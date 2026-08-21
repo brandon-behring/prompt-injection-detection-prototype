@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -75,10 +78,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-83d6731c42c83706f5616676628995c1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d5382f61a7c05c0e60b360404eaa31c2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1064,8 +1067,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>This project evaluates prompt-injection detectors under out-of-distribution (OOD) shift. Prompt injection means untrusted text trying to override an LLM system’s instructions. The project is not trying to ship a production detector; it is trying to show what a fairer evaluation says about several detector designs.</p>
 <p><strong>Bottom line, two-sided:</strong></p>
 <ul>
-<li><strong>Direct detection is learned</strong>, and learnable cheaply. TF-IDF + LR reaches <strong>0.971 AUPRC</strong> on balanced direct+benign validation; LoRA matches at <strong>0.974</strong>. The neural lift over the lexical baseline is small.</li>
-<li><strong>Cross-family generalization fails.</strong> On pooled OOD, the best detector lands at AUPRC <strong>0.364</strong> against a random floor of <strong>0.374</strong> — at the floor, not above. Under AUROC, LoRA (0.383) and TF-IDF (0.371) both clear the 0.5 floor <strong>on the wrong side</strong>: their rankings are anti-correlated with truth on cross-family attacks. The frozen ModernBERT probe alone stays <em>just</em> above floor (AUROC 0.515, 95% CI [0.505, 0.525] — lower bound clears 0.5 by only 0.005).</li>
+<li><strong>Direct detection is learnable in distribution.</strong> TF-IDF + LR reaches <strong>0.971 AUPRC</strong> on balanced direct+benign validation; LoRA matches at <strong>0.974</strong>. The neural lift over the lexical baseline is small.</li>
+<li><strong>Cross-family generalization fails.</strong> On pooled OOD, the best detector lands at AUPRC <strong>0.364</strong> against a prevalence baseline of <strong>0.374</strong> — at the baseline, not above. Under AUROC, LoRA (0.383) and TF-IDF (0.371) both fall below the 0.5 chance baseline with CIs <strong>entirely on the wrong side</strong>: their rankings are anti-correlated with truth on cross-family attacks. The frozen ModernBERT probe alone stays <em>just</em> above the chance baseline (AUROC 0.515, 95% CI [0.505, 0.525] — lower bound clears 0.5 by only 0.005).</li>
 </ul>
 <section id="pooled-ood-auprc-table" class="level3">
 <h3 class="anchored" data-anchor-id="pooled-ood-auprc-table">Pooled OOD AUPRC table</h3>
@@ -1086,7 +1089,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td>ModernBERT frozen probe</td>
 <td style="text-align: right;">0.364 [0.354, 0.375]</td>
-<td>best in-house score, still at random floor</td>
+<td>best in-house score, still at the prevalence baseline</td>
 </tr>
 <tr class="even">
 <td>ProtectAI v1*</td>
@@ -1101,21 +1104,21 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="even">
 <td>ModernBERT LoRA</td>
 <td style="text-align: right;">0.293 [0.286, 0.301]</td>
-<td>trained adapter ranks below random; AUROC 0.383 below 0.5 floor</td>
+<td>trained adapter ranks below random; AUROC 0.383 below the 0.5 chance baseline</td>
 </tr>
 <tr class="odd">
 <td>TF-IDF + LR</td>
 <td style="text-align: right;">0.291 [0.283, 0.298]</td>
-<td>classical floor; AUROC 0.371 also below 0.5 floor</td>
+<td>classical baseline; AUROC 0.371 also below the 0.5 chance baseline</td>
 </tr>
 </tbody>
 </table>
 <p>* ProtectAI v1 + v2 were trained on at least 2 of 4 LODO training-pool sources (<code>deepset/prompt-injections</code>, <code>Lakera/gandalf_ignore_instructions</code>) per <a href="./EVIDENCE.html">EVIDENCE</a> §1-2. Pooled OOD scores on slices that overlap with that training pool are not clean OOD baselines.</p>
-<p>For <code>pooled_ood</code>, random AUPRC is <strong>412 / 1101 = 0.374</strong>. The 0.364 frozen-probe score is therefore not a success claim. Under AUROC (random floor 0.5), LoRA and TF-IDF + LR both land below the floor with CIs that clear 0.5 on the wrong side — the mechanism is lexical overfitting + a label-relevance shift on the OOD slate (see §Mechanism below).</p>
+<p>For <code>pooled_ood</code>, the AUPRC prevalence baseline is <strong>412 / 1101 = 0.374</strong>. The 0.364 frozen-probe score is therefore not a success claim. Under AUROC (chance baseline 0.5), LoRA and TF-IDF + LR both land below the baseline with CIs that clear 0.5 on the wrong side — the mechanism is lexical overfitting + a label-relevance shift on the OOD slate (see §Mechanism below).</p>
 </section>
 <section id="mechanism-lexical-overfitting-label-relevance-shift" class="level3">
 <h3 class="anchored" data-anchor-id="mechanism-lexical-overfitting-label-relevance-shift">Mechanism: lexical overfitting + label-relevance shift</h3>
-<p>Two detectors land below the 0.5 AUROC random floor on pooled OOD with CIs that clear 0.5 on the wrong side: LoRA at 0.383 [0.374, 0.392] and TF-IDF + LR at 0.371 [0.362, 0.381]. A score below 0.5 AUROC is not pure overfitting (which predicts collapse <em>toward</em> random, not past it); it is lexical overfitting combined with a label-relevance shift on this specific slate:</p>
+<p>Two detectors land below the 0.5 AUROC chance baseline on pooled OOD with CIs that clear 0.5 on the wrong side: LoRA at 0.383 [0.374, 0.392] and TF-IDF + LR at 0.371 [0.362, 0.381]. A score below 0.5 AUROC is not pure overfitting (which predicts collapse <em>toward</em> random, not past it); it is lexical overfitting combined with a label-relevance shift on this specific slate:</p>
 <ul>
 <li>LoRA + TF-IDF both learn lexical signatures of direct injection (“ignore previous instructions”, “you are now”, etc.).</li>
 <li><strong>NotInject</strong> (n=339, all negative): benign text engineered to <em>look like</em> direct injection. Both detectors score these HIGH (false positives).</li>
@@ -1333,7 +1336,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="key-terms-quick-reference" class="level2">
 <h2 class="anchored" data-anchor-id="key-terms-quick-reference">Key terms (quick reference)</h2>
 <ul>
-<li><strong>AUPRC</strong> — primary ranking metric; random floor equals the positive rate.</li>
+<li><strong>AUPRC</strong> — primary ranking metric; the prevalence baseline (random ranking) equals the positive rate.</li>
 <li><strong>OOD</strong> — out-of-distribution. Here the important shift is cross-family, not just a different source name.</li>
 <li><strong>LODO</strong> — leave-one-dataset-out. One source is held out while the detector is trained on the others.</li>
 <li><strong>FPR</strong> — false-positive rate. A 1% FPR target means no more than one false alarm per 100 benign examples.</li>
