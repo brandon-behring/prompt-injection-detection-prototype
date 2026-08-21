@@ -21,33 +21,33 @@ it is trying to show what a fairer evaluation says about several detector design
 
 **Bottom line, two-sided:**
 
-- **Direct detection is learned**, and learnable cheaply. TF-IDF + LR reaches **0.971 AUPRC** on balanced direct+benign validation; LoRA matches at **0.974**. The neural lift over the lexical baseline is small.
-- **Cross-family generalization fails.** On pooled OOD, the best detector lands at AUPRC **0.364** against a random floor of **0.374** — at the floor, not above. Under AUROC, LoRA (0.383) and TF-IDF (0.371) both clear the 0.5 floor **on the wrong side**: their rankings are anti-correlated with truth on cross-family attacks. The frozen ModernBERT probe alone stays *just* above floor (AUROC 0.515, 95% CI [0.505, 0.525] — lower bound clears 0.5 by only 0.005).
+- **Direct detection is learnable in distribution.** TF-IDF + LR reaches **0.971 AUPRC** on balanced direct+benign validation; LoRA matches at **0.974**. The neural lift over the lexical baseline is small.
+- **Cross-family generalization fails.** On pooled OOD, the best detector lands at AUPRC **0.364** against a prevalence baseline of **0.374** — at the baseline, not above. Under AUROC, LoRA (0.383) and TF-IDF (0.371) both fall below the 0.5 chance baseline with CIs **entirely on the wrong side**: their rankings are anti-correlated with truth on cross-family attacks. The frozen ModernBERT probe alone stays *just* above the chance baseline (AUROC 0.515, 95% CI [0.505, 0.525] — lower bound clears 0.5 by only 0.005).
 
 ### Pooled OOD AUPRC table
 
 | Detector | Pooled OOD AUPRC | Read |
 |---|---:|---|
-| ModernBERT frozen probe | 0.364 [0.354, 0.375] | best in-house score, still at random floor |
+| ModernBERT frozen probe | 0.364 [0.354, 0.375] | best in-house score, still at the prevalence baseline |
 | ProtectAI v1\* | 0.361 [0.330, 0.391] | reference scorer with verified training-pool overlap; not a clean OOD baseline |
 | ProtectAI v2\* | 0.314 [0.283, 0.345] | reference scorer with verified training-pool overlap; does not dominate v1 |
-| ModernBERT LoRA | 0.293 [0.286, 0.301] | trained adapter ranks below random; AUROC 0.383 below 0.5 floor |
-| TF-IDF + LR | 0.291 [0.283, 0.298] | classical floor; AUROC 0.371 also below 0.5 floor |
+| ModernBERT LoRA | 0.293 [0.286, 0.301] | trained adapter ranks below random; AUROC 0.383 below the 0.5 chance baseline |
+| TF-IDF + LR | 0.291 [0.283, 0.298] | classical baseline; AUROC 0.371 also below the 0.5 chance baseline |
 
 \* ProtectAI v1 + v2 were trained on at least 2 of 4 LODO training-pool sources
 (`deepset/prompt-injections`, `Lakera/gandalf_ignore_instructions`) per
 [EVIDENCE](./EVIDENCE.md) §1-2. Pooled OOD scores on slices that overlap with
 that training pool are not clean OOD baselines.
 
-For `pooled_ood`, random AUPRC is **412 / 1101 = 0.374**. The 0.364 frozen-probe
-score is therefore not a success claim. Under AUROC (random floor 0.5), LoRA
-and TF-IDF + LR both land below the floor with CIs that clear 0.5 on the
+For `pooled_ood`, the AUPRC prevalence baseline is **412 / 1101 = 0.374**. The 0.364
+frozen-probe score is therefore not a success claim. Under AUROC (chance baseline 0.5), LoRA
+and TF-IDF + LR both land below the baseline with CIs that clear 0.5 on the
 wrong side — the mechanism is lexical overfitting + a label-relevance shift
 on the OOD slate (see §Mechanism below).
 
 ### Mechanism: lexical overfitting + label-relevance shift
 
-Two detectors land below the 0.5 AUROC random floor on pooled OOD with CIs
+Two detectors land below the 0.5 AUROC chance baseline on pooled OOD with CIs
 that clear 0.5 on the wrong side: LoRA at 0.383 [0.374, 0.392] and TF-IDF + LR
 at 0.371 [0.362, 0.381]. A score below 0.5 AUROC is not pure overfitting (which
 predicts collapse *toward* random, not past it); it is lexical overfitting
@@ -205,7 +205,7 @@ make render-figures   # render canonical F1-F5 figures from evals/
 
 ## Key terms (quick reference)
 
-- **AUPRC** — primary ranking metric; random floor equals the positive rate.
+- **AUPRC** — primary ranking metric; the prevalence baseline (random ranking) equals the positive rate.
 - **OOD** — out-of-distribution. Here the important shift is cross-family, not just a different source name.
 - **LODO** — leave-one-dataset-out. One source is held out while the detector is trained on the others.
 - **FPR** — false-positive rate. A 1% FPR target means no more than one false alarm per 100 benign examples.
