@@ -16,6 +16,7 @@ ADRs document significant decisions in [Michael Nygard format](https://www.cogni
   - SPEC_GREENFIELD appendix row updated: `locked-to-X (see ADR-NNN)`
   - SPEC_SHEET corresponding slot updated: `[LOCKED: X (per ADR-NNN)]`
   - SUBMISSION_AUDIT.md regenerates from ADRs (via `scripts/regenerate_audit.py`); CI hard-gate
+- **Exception of 2026-12-17**: one governance record was withdrawn, and wording in six others was edited in place. No method or result changed. The numbers run to 081; 80 records remain.
 
 ## Template
 
@@ -35,7 +36,7 @@ Each ADR file begins with YAML frontmatter for `scripts/regenerate_audit.py`:
 ---
 adr_id: NNN
 slug: brief-alignment
-title: Brief alignment with Ciphero take-home requirements
+title: Brief alignment with take-home requirements
 date: 2026-MM-DD
 status: Accepted | Proposed | Superseded | Deprecated | Rejected
 lifecycle-note: <OPTIONAL — verbose lifecycle context that doesn't fit pure-Nygard `status:` per ADR-081 narrow-relaxation discipline; e.g. "methodology lock — execution deferred to vX.Y.Z per ..." for ADRs that are Accepted-but-pending-execution>

@@ -77,7 +77,7 @@ All notable changes documented per Keep-a-Changelog 1.1.0.
 
 ## [v1.0.0] - 2026-05-18
 ### Submission
-- Initial Ciphero take-home submission.
+- Initial take-home submission.
 - Quarto site published to GH Pages.
 - 3 trained-rung checkpoints published to HF Hub per ADR-032.
 - See methodology writeup at https://brandon-behring.github.io/prompt-injection-detection-prototype/
@@ -151,7 +151,7 @@ GH Pages publishes a single live URL pinned to whatever the latest deploy was. T
 - **Reviewer-feedback-driven methodology revision**: bump to `v2.0.0` via superseding ADR with rationale; signals "re-read" to anyone watching the repo.
 - **Rehearsal failure cascade**: if `v0.9.0-rc1` reveals a foundational publish-pipeline issue (e.g., `quarto-actions/publish@v2` is broken on the GH runners), fall back to a manual `quarto publish gh-pages` via the developer's local machine — fix-forward, not abandon-the-format; document via Phase 5 incident note.
 - **Phase 1+ surprise that requires phase-boundary tagging**: if a Phase 2-3 surprise (e.g., a training run that's particularly valuable to be able to reproduce in isolation) emerges, add a phase-boundary tag (`v0.2.0-phase2-training-complete`) via Phase 1+ ADR amendment; tag-flood-avoidance is heuristic, not absolute.
-- **Multi-org / multi-account complications**: if the repo is moved to a Ciphero org post-submission, the URLs in the submission email become legacy redirects; mitigation = preserve the old URLs as GitHub repo redirects for at least 1 year.
+- **Multi-org / multi-account complications**: if the repo is moved to another org post-submission, the URLs in the submission email become legacy redirects; mitigation = preserve the old URLs as GitHub repo redirects for at least 1 year.
 
 ## Alternatives Considered
 

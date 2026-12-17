@@ -48,7 +48,7 @@
       "status": "failed",
       "bytes_transferred": null,
       "duration_sec": 0.465,
-      "error": "Command '['rsync', '-az', '--no-owner', '--no-group', '--no-perms', '--omit-dir-times', '-e', 'ssh -p 18632 -i /home/brandon_behring/.ssh/id_ed25519 -o StrictHostKeyChecking=accept-new', 'root@154.54.102.43:/workspace/prompt-injection-detection-submission/evals/checkpoints/full_ft/', '/home/brandon_behring/Claude/prompt-injection-detection-submission/evals/checkpoints/full_ft']' returned non-zero exit status 23."
+      "error": "Command '['rsync', '-az', '--no-owner', '--no-group', '--no-perms', '--omit-dir-times', '-e', 'ssh -p <port> -i <key> -o StrictHostKeyChecking=accept-new', 'root@<pod>:/workspace/prompt-injection-detection-submission/evals/checkpoints/full_ft/', '/home/brandon_behring/Claude/prompt-injection-detection-submission/evals/checkpoints/full_ft']' returned non-zero exit status 23."
     },
     {
       "label": "log",

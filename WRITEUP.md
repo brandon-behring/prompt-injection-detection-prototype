@@ -25,10 +25,10 @@ are defined on first use in either guide and cross-referenced to
   distillation including the headline + mechanism + direct-detection
   check tables.
 - **Methodology spokes** (deep-dive references) → 8 files under
-  [WRITEUP/](./WRITEUP/) covering data decisions, evaluation design,
+  [WRITEUP/](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/WRITEUP) covering data decisions, evaluation design,
   model details, threshold policy, reference-scorer audit, methodology
   guarantees, reproducibility, limitations + future work.
-- **Decision trail** → 81 ADRs at [decisions/](./decisions/).
+- **Decision trail** → 80 ADRs at [decisions/](./decisions/README.md).
 
 ## Why two guides?
 
@@ -108,9 +108,9 @@ The "what could be wrong with this" narrative is in
 
 The appendix-class material (operating-point tables, calibration
 detail, per-source breakdowns, raw artifact pointers) now lives in
-[RESULTS.md](./RESULTS.md) and the [WRITEUP/](./WRITEUP/) spokes
+[RESULTS.md](./RESULTS.md) and the [WRITEUP/](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/WRITEUP) spokes
 (8 methodology references). The decision trail is at
-[decisions/](./decisions/).
+[decisions/](./decisions/README.md).
 
 For the original single-document v1.0.0 content verbatim, see the
 [`tree/v1.0.0`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/v1.0.0/WRITEUP.md)

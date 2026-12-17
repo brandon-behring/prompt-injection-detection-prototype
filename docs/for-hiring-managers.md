@@ -77,9 +77,10 @@ See [RESULTS](../RESULTS.md) for the direct, OOD, and ablation tables.
 
 ## 4. What does this say about how the candidate thinks?
 
-- **Spec-Driven Development**: 81 immutable Architecture Decision Records
-  (ADRs) lock methodology choices *before* code is written. Browse
-  [decisions/](../decisions/) for the justification trail.
+- **Spec-Driven Development**: 80 ADRs (Architecture Decision Records)
+  record the methodology choices; the first 40 were accepted before any code
+  under `src/`. Browse
+  [decisions/](../decisions/README.md) for the justification trail.
 - **Confound-control discipline**: when the headline result raised the natural
   follow-up question (*does a bigger context window fix the OOD gap?*), the
   candidate designed a controlled ablation. The result was a publishable null.
@@ -95,12 +96,12 @@ The same set of signals indexed against concrete repo evidence:
 |---|---|---|
 | Designs fair ML evaluations | LODO source-disjoint splits, OOD/direct separation, undefined-metric handling on single-class slices | [RESULTS.md](../RESULTS.md), [WRITEUP/eval-design](../WRITEUP/eval-design.md) |
 | Handles negative results honestly | Pooled OOD failure is the headline (not hidden); below-floor AUROC framed explicitly | [README §Executive summary](../README.md#executive-summary), [WRITEUP_PAPER §4 Results](../WRITEUP_PAPER.md) |
-| Methodology before results | 81 ADRs locked before code; SPEC_GREENFIELD pre-flight spec | [decisions/](../decisions/), [SPEC_GREENFIELD](https://github.com/brandon-behring/prompt-injection-detection-prototype/blob/main/SPEC_GREENFIELD.md) |
+| Methodology before results | The first 40 of 80 ADRs accepted before any code under `src/`; SPEC_GREENFIELD pre-flight spec | [decisions/](../decisions/README.md), [SPEC_GREENFIELD](https://github.com/brandon-behring/prompt-injection-detection-prototype/blob/main/SPEC_GREENFIELD.md) |
 | Controls confounds | DeBERTa context-window ablation; null result published | [WRITEUP/model-rungs.md](../WRITEUP/model-rungs.md), [ADR-060](../decisions/ADR-060-deberta-v3-base-long-context-ablation-methodology.md) |
-| Builds reproducible artifacts | Per-row predictions + bootstrap CIs with seed-stability check + T0/T1/T3 cost tiers | [WRITEUP/reproducibility.md](../WRITEUP/reproducibility.md), [evals/](../evals/) |
+| Builds reproducible artifacts | Per-row predictions + bootstrap CIs with seed-stability check + T0/T1/T3 cost tiers | [WRITEUP/reproducibility.md](../WRITEUP/reproducibility.md), [evals/](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/evals) |
 | Library-first / upstream contribution | eval-toolkit primitives; upstream issues filed before any local workaround | [decisions/library_imports.md](../decisions/library_imports.md), [decisions/upstream_issues.md](../decisions/upstream_issues.md) |
 | Writes for multiple audiences | Hiring scan, README, paper, narrative, results-only, ADR trail | Quarto sidebar |
-| Audit-class self-discipline | Project-shipped audit validators (audit_value_bindings, audit_citation_alignment); upstream issues filed when the validator's own quality is the gap | [scripts/audit_*.py](../scripts/), [decisions/upstream_issues.md](../decisions/upstream_issues.md) |
+| Audit-class self-discipline | Project-shipped audit validators (audit_value_bindings, audit_citation_alignment); upstream issues filed when the validator's own quality is the gap | [scripts/audit_*.py](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/scripts), [decisions/upstream_issues.md](../decisions/upstream_issues.md) |
 
 ## 5. How to review this in 5 minutes
 
@@ -113,16 +114,16 @@ scan above, here is a concrete 5-minute review path:
 4. **~1 min** — [WRITEUP/reproducibility.md](../WRITEUP/reproducibility.md): can the artifact actually be re-run at T0 (laptop) / T3 (cloud)?
 5. **~1 min** — [WRITEUP/limitations-and-future-work.md](../WRITEUP/limitations-and-future-work.md): does the candidate know what this work does NOT prove?
 
-If anything in step 2 or 3 looks shaky, the [evals/](../evals/)
+If anything in step 2 or 3 looks shaky, the [evals/](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/evals)
 directory has the raw artifacts: per-fold metrics, bootstrap-CI
-sidecars, persisted predictions per row. The [`scripts/audit_*.py`](../scripts/)
+sidecars, persisted predictions per row. The [`scripts/audit_*.py`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/scripts)
 audits run on every push (see `.github/workflows/audit-writeup.yml`).
 
 If you want the deeper read, pick a guide:
 [WRITEUP_PAPER.md](../WRITEUP_PAPER.md) (academic IMRAD; ~20–25 min) or
 [WRITEUP_NARRATIVE.md](../WRITEUP_NARRATIVE.md) (5-act narrative; ~15–20 min)
 — both cover the same content + cite the 8 topic spokes
-([WRITEUP/](../WRITEUP/)) for deep dives on data decisions, model
+([WRITEUP/](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/WRITEUP)) for deep dives on data decisions, model
 details, evaluation design, threshold policy, reference-scorer audit,
 methodology guarantees, limitations + future work, and reproducibility.
 The full reading-guide is at [`READING_GUIDE.md`](../READING_GUIDE.md).

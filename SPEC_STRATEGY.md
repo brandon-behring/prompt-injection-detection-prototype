@@ -34,7 +34,7 @@ The point of this document is to make the **SDD judgment itself** legible to a r
 - **Constitution**: split across `docs/MISSION.md` + `docs/TECH_STACK.md` + `docs/ROADMAP.md`
 - **Spec**: `SPEC_GREENFIELD.md` (binding pre-Phase-0 contract; 50-row decision ledger with reference anchors)
 - **Filled spec** (post-Phase-0): `SPEC_SHEET.md` (same skeleton; locked values)
-- **Writeup + evidence**: `WRITEUP.md`, `EVIDENCE.md`, `NEXT_STEPS.md`, `SUBMISSION_TEMPLATE.md`, `SUBMISSION_AUDIT.md` (script-generated from ADRs)
+- **Writeup + evidence**: `WRITEUP.md`, `EVIDENCE.md`, `NEXT_STEPS.md`, `SUBMISSION_AUDIT.md` (script-generated from ADRs)
 - **Discipline**: `code_quality.md`, `STYLE.md`, `assumptions.md` (severity-tagged registry)
 - **Decision records**: `decisions/` (ADR index, ADR_TEMPLATE, upstream_issues, library_imports)
 - **Conversation provenance**: `transcripts/` (gitignored except README; private by default; emailed separately)
@@ -81,4 +81,4 @@ If any of the following land, upgrade the spec strategy accordingly:
 
 - **Unknown**: which specific dataset slate / rung ladder / OOD slice composition the brief will support. **Default assumption**: source slate decided at Phase 0-02 from `docs/research/datasets/` candidate set. **Risk if wrong**: Phase 0 surfaces a brief-mandated source we hadn't considered; handle via kit-level supersession path (write a new ADR that supersedes the relevant SPEC_GREENFIELD ledger row).
 - **Unknown**: compute budget. **Default assumption**: H100 via runpod-deploy with cost cap per Phase 0-08. **Risk if wrong**: brief mandates a cheaper / different GPU class; superseding ADR.
-- **Unknown**: reviewer's methodology literacy. **Default assumption**: ML practitioner who knows LODO, bootstrap CI, calibration. **Risk if wrong**: reviewer needs more explanatory prose; `docs/GLOSSARY.md` covers the jargon load; reviewer can read SUBMISSION_TEMPLATE → README → WRITEUP §1 for the layered entry.
+- **Unknown**: reviewer's methodology literacy. **Default assumption**: ML practitioner who knows LODO, bootstrap CI, calibration. **Risk if wrong**: reviewer needs more explanatory prose; `docs/GLOSSARY.md` covers the jargon load; reviewer can read README → WRITEUP §1 for the layered entry.

@@ -155,7 +155,7 @@ Three separate stores means rotation discipline is critical. The pre-flight scri
 
 - **Production-grade deployment scope extension** triggers migration to a cloud secret manager (option B from the Q5 walk) — Doppler / Infisical / 1Password / AWS Secrets Manager / GCP Secret Manager — via superseding ADR. The CI auth chain + audit logging needed at production grade exceeds what three-store split provides.
 - **Phase 1+ surfaces 5+ more secrets** (e.g., a third LLM-judge ablation per ADR-018 afterword expanding to gpt-4.1 / opus-4-7 / o1 / o3) — friction of three-store rotation starts to dominate; superseding ADR migrates to a secret manager. Currently below the friction threshold (4 secrets).
-- **Repo migration to a Ciphero org** post-submission — GH Actions repo Secrets must be re-provisioned at the new repo location; documented in the rotation runbook.
+- **Repo migration to another org** post-submission — GH Actions repo Secrets must be re-provisioned at the new repo location; documented in the rotation runbook.
 
 ## Alternatives Considered
 

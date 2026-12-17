@@ -563,7 +563,7 @@ and per-prediction empirical validation of the proposed mechanism.
 ### Decisions (Architecture Decision Records)
 
 Selected key ADRs cited in this paper; full list at
-[decisions/](./decisions/):
+[decisions/](./decisions/README.md):
 
 - **ADR-005** — Methodology principles (incl. three-state
   contamination taxonomy)

@@ -566,11 +566,11 @@ HF Hub checkpoints: [BBehring/prompt-injection-frozen-probe](https://huggingface
 
 - **Numbers**: [RESULTS.md](./RESULTS.md) for all canonical tables
   and the 5 figures.
-- **Methodology depth**: 8 detailed spokes under [WRITEUP/](./WRITEUP/) —
+- **Methodology depth**: 8 detailed spokes under [WRITEUP/](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/WRITEUP) —
   data decisions, evaluation design, model details, threshold policy,
   reference-scorer audit, methodology guarantees, reproducibility,
   limitations and future work.
-- **Decision rationale**: 81 ADRs at [decisions/](./decisions/) lock
+- **Decision rationale**: 80 ADRs at [decisions/](./decisions/README.md) record
   the methodology choices.
 - **Cost ledger**: [evals/cost_ledger.csv](./evals/cost_ledger.csv)
   for full GPU and API spend accounting.

@@ -16,7 +16,7 @@ remain the source of truth for decision changes.
 
 - [`code_quality.md`](./code_quality.md) - implementation discipline.
 - [`assumptions.md`](./assumptions.md) - historical assumptions with current-state overlay.
-- [`decisions/`](./decisions/) - ADR index and immutable decision records.
+- [`decisions/`](./decisions/README.md) - ADR index and immutable decision records.
 - [`EVIDENCE.md`](./EVIDENCE.md) - external-evidence audit trail.
 - [`SUBMISSION_AUDIT.md`](./SUBMISSION_AUDIT.md) - generated claim-status ledger.
 
@@ -178,7 +178,7 @@ Gate: every checkbox ticked; analysis JSON outputs match schemas.
 - [ ] HF Hub model repos published per ADR-032 (headline rungs only with model card discipline)
 - [ ] CHANGELOG.md committed per ADR-033 (Keep-a-Changelog 1.1.0 format); `v0.9.0-rc1` rehearsal tag fired (catches first-time-CI issues); `v1.0.0` submission tag created; GH release object carries CHANGELOG + `_site.tar.gz` asset
 - [ ] `WRITEUP/reproducibility.md` spoke populated with T0+T1+T3 tier ladder per ADR-034
-- [ ] All `[TBD: value]` / `[OPEN]` markers in submission templates resolved or justified
+- [ ] All `[TBD: value]` / `[OPEN]` markers resolved or justified
 
 Gate: every checkbox ticked; reviewer URLs (source pin at `tree/v1.0.0` + live Quarto site + GH release page) all resolve; transcripts ready for private email attachment.
 
@@ -492,7 +492,7 @@ Per-ADR `acceptance_criterion:` frontmatter fields collectively cover the granul
 
 ### Submission-readiness sign-off
 
-`SUBMISSION_TEMPLATE.md` (or `SUBMISSION.md` cover-letter) quotes the 6 gates so the submission-readiness check is reviewer-readable at submission tag. The submission is not ready until every gate above passes.
+The submission is not ready until every gate above passes.
 
 ---
 
