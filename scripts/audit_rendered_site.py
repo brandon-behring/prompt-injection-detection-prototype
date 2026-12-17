@@ -90,6 +90,24 @@ def rendered_raw_links(site_root: Path) -> list[str]:
     return failures
 
 
+def dead_folder_links(site_root: Path) -> list[str]:
+    """Internal links to a folder without an index page: GitHub lists it, GH Pages answers 404."""
+    failures: list[str] = []
+    for html_path in sorted(site_root.rglob("*.html")):
+        text = html_path.read_text(encoding="utf-8", errors="replace")
+        for match in LINK_RE.finditer(text):
+            link = match.group(1)
+            if is_external_or_fragment(link):
+                continue
+            path_part = urlsplit(link).path
+            if not path_part.endswith("/"):
+                continue
+            base = site_root if path_part.startswith("/") else html_path.parent
+            if not (base / path_part.lstrip("/") / "index.html").exists():
+                failures.append(f"{rel(html_path, site_root)} -> {link}")
+    return failures
+
+
 def embedded_source_code_blocks(site_root: Path) -> list[str]:
     failures: list[str] = []
     for html_path in sorted(site_root.rglob("*.html")):
@@ -141,6 +159,13 @@ def audit(site_root: Path) -> list[str]:
     if raw_links:
         failures.append(
             "Rendered internal links still point at raw .md/.ipynb files:\n" + "\n".join(raw_links)
+        )
+
+    folder_links = dead_folder_links(site_root)
+    if folder_links:
+        failures.append(
+            "Rendered internal links point at folders without an index page (404 on GH Pages):\n"
+            + "\n".join(folder_links)
         )
 
     source_blocks = embedded_source_code_blocks(site_root)

@@ -12,7 +12,7 @@ description: "Three-library tooling split, prediction-persistence pattern, SDD d
 
 - **Three-library tooling split**: `eval-toolkit` (methodology-aware harness — bootstrap CIs / calibration / leakage / splits / paired-bootstrap), `runpod-deploy` (cloud orchestration), `research_toolkit` (literature dossier pipeline). Each survives across iterations as a durable knowledge artifact.
 - **Prediction-persistence pattern [LOCKED]**: 282 prediction parquets persisted per ADR-013 + ADR-021 so downstream threshold / calibration analyses run from artifacts without re-running inference.
-- **SDD / ADR process**: 81 ADRs accepted across Phase 0-00 through ADR-081 (ADR-078 EXECUTIVE_SUMMARY absorption + ADR-079 two-guide reader architecture + ADR-080 reviewer-URL-pin numeric correction + ADR-081 frontmatter `status:` field-split narrow-relaxation; v1.3.0 + v1.3.1 + v1.3.2 governance closures); each significant decision locked before code; `SUBMISSION_AUDIT.md` regenerates from ADR frontmatter via `scripts/regenerate_audit.py` (CI hard-gate per ADR-039).
+- **SDD / ADR process**: 80 ADRs, numbered up to ADR-081 (ADR-078 EXECUTIVE_SUMMARY absorption + ADR-079 two-guide reader architecture + ADR-080 reviewer-URL-pin numeric correction + ADR-081 frontmatter `status:` field-split narrow-relaxation; v1.3.0 + v1.3.1 + v1.3.2 governance closures); the first 40 were accepted before any code under `src/`; `SUBMISSION_AUDIT.md` regenerates from ADR frontmatter via `scripts/regenerate_audit.py` (CI hard-gate per ADR-039).
 - **Library-first invariant** (project-wide per Phase 4 Q6 reaffirmation): audit `eval-toolkit + runpod-deploy + research_toolkit` BEFORE writing project glue. Upstream gaps land in `decisions/upstream_issues.md` before any local workaround. ADR-047 retrofitted 4 hand-rolls in a single carryforward refactor.
 :::
 
@@ -126,7 +126,7 @@ the no-orphaned-code discipline.
 
 - **Statistical apparatus consuming these guarantees** → [`eval-design.md`](./eval-design.md)
 - **Reproducibility recipe consuming the toolchain** → [`reproducibility.md`](./reproducibility.md)
-- **Per-decision ADR trail** → [`../decisions/`](../decisions/) + [`../SUBMISSION_AUDIT.md`](../SUBMISSION_AUDIT.md)
+- **Per-decision ADR trail** → [`../decisions/`](../decisions/README.md) + [`../SUBMISSION_AUDIT.md`](../SUBMISSION_AUDIT.md)
 - **Upstream-issue ledger** → [`../decisions/upstream_issues.md`](../decisions/upstream_issues.md)
 
 **Linked ADRs**: ADR-013 (per-row predictions persistence), ADR-020
