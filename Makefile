@@ -151,7 +151,7 @@ eval-from-hub:
 # render itself is a pure static-doc step that doesn't need real secrets. Pass
 # stub values to satisfy the validator per Item 2 Q7 lock (v1.0.0 closure sweep).
 site:
-	HF_TOKEN=stub RUNPOD_API_KEY=stub OPENAI_API_KEY=stub quarto render
+	HF_TOKEN=stub RUNPOD_API_KEY=stub OPENAI_API_KEY=stub ANTHROPIC_API_KEY=stub quarto render
 
 # `make site-audit` — hard rendered-site gate for GH Pages publish quality.
 # Fails on raw Markdown/notebook copies, missing notebook HTML pages, or rendered
@@ -161,7 +161,7 @@ site-audit:
 
 # `make site-preview` — live-reload dev server for local Quarto preview.
 site-preview:
-	HF_TOKEN=stub RUNPOD_API_KEY=stub OPENAI_API_KEY=stub quarto preview
+	HF_TOKEN=stub RUNPOD_API_KEY=stub OPENAI_API_KEY=stub ANTHROPIC_API_KEY=stub quarto preview
 
 # `make build-results-json` — aggregate per_cell + marginal_cells into
 # evals/results.json (the HF Hub model-card data source + T0 score-match

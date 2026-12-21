@@ -114,6 +114,8 @@ floor.
 **What F1 does not show:** deployment readiness, per-slice behavior, or whether
 single-class slices were caught at a fixed threshold.
 
+<a id="1b-ablation-does-a-longer-context-backbone-fix-the-ood-gap"></a>
+
 ## §1B Ablation: does a longer-context backbone fix the OOD gap?
 
 The headline table at §1 shows ModernBERT's frozen-probe (8192-token native

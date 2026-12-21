@@ -17,6 +17,8 @@ Both guides cover the same content. Pick the register that fits.
 
 ## Persona-specific paths
 
+<a id="technical-reviewer-path"></a>
+
 ### Path A — Academic reviewer (~20–25 min)
 
 Read [WRITEUP_PAPER.md](./WRITEUP_PAPER.md) end-to-end. It is structured
