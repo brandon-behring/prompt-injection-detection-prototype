@@ -39,11 +39,12 @@ repos:
             "pyarrow==24.0.0",
             "scikit-learn==1.8.0",
           ]
-        args: [--strict]
-        # v1.2.8: notebooks/ are folder-paired Jupytext exploratory code with
-        # untyped pandas/numpy operations; pyproject.toml [tool.mypy]
-        # exclude already lists them but pre-commit invokes mypy with
-        # explicit file paths so a hook-level exclude is also needed.
+        # The whole project, as in the lint job. With only the changed files, a commit
+        # that changes a test but not the script it imports fails on the import.
+        args: [--strict, .]
+        pass_filenames: false
+        # A change under notebooks/ alone does not start the check;
+        # pyproject.toml [tool.mypy] leaves them out of it.
         exclude: ^notebooks/
   - repo: https://github.com/kynan/nbstripout
     rev: 0.7.1

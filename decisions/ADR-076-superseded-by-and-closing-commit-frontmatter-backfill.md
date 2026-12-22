@@ -169,7 +169,7 @@ CLAIM count goes 75 → 76 (this ADR added).
 - Future ADRs in the v1.2.x trail (ADR-076 onward) start with the
   same empty-closing_commit pattern by design; the recursive backfill
   cycle is documented as a known governance pattern in this ADR
-- All 8 target ADRs' decision content is unchanged; only frontmatter
+- All 7 target ADRs' decision content is unchanged; only frontmatter
   audit-trail metadata is restored
 - v1.2.13 patch's subsequent commits (C2 reader-facing accuracy sweep
   through C7 audit-trail close) can safely claim "76 ADRs" because

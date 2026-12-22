@@ -176,7 +176,7 @@ Inserted after each phase in `docs/ROADMAP.md`: before exiting the phase, audit 
 
 ## SDD (Spec-Driven Development)
 
-Methodology where a binding spec drives implementation. Decisions locked before code; ADRs document changes. Tests are invariants. See `SPEC_STRATEGY.md` for the chosen pack-size + alternatives rejected.
+Methodology where a binding spec drives implementation. The first decisions are locked before code; ADRs document the later ones and every change. Tests are invariants. See `SPEC_STRATEGY.md` for the chosen pack-size + alternatives rejected.
 
 ## SPEC_GREENFIELD.md
 

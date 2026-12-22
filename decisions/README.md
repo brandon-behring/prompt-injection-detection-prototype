@@ -16,7 +16,7 @@ ADRs document significant decisions in [Michael Nygard format](https://www.cogni
   - SPEC_GREENFIELD appendix row updated: `locked-to-X (see ADR-NNN)`
   - SPEC_SHEET corresponding slot updated: `[LOCKED: X (per ADR-NNN)]`
   - SUBMISSION_AUDIT.md regenerates from ADRs (via `scripts/regenerate_audit.py`); CI hard-gate
-- **Exception of 2026-12-17**: one governance record was withdrawn, and wording in six others was edited in place. No method or result changed. The numbers run to 081; 80 records remain.
+- **Exception of 2026-12-17**: one governance record was withdrawn, and text in six others (032, 033, 035, 064, 072, 076) was edited in place. No method or result changed. The numbers run to 081; 80 records remain.
 
 ## Template
 

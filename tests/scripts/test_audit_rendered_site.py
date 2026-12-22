@@ -24,6 +24,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parents[2] / "scripts"
 sys.path.insert(0, str(SCRIPTS_DIR))
 
 from audit_rendered_site import (  # noqa: E402
+    audit,
     _plain_text_from_html,
     dead_folder_links,
     expected_html_paths,
@@ -157,3 +158,10 @@ def test_dead_folder_links_accepts_served_and_external_folders(tmp_path: Path) -
         encoding="utf-8",
     )
     assert dead_folder_links(tmp_path) == []
+
+
+@pytest.mark.unit
+def test_audit_reports_dead_folder_links(tmp_path: Path) -> None:
+    """`audit` runs the folder check, so `make site-audit` fails on such a link."""
+    (tmp_path / "page.html").write_text('<a href="./gone/">x</a>', encoding="utf-8")
+    assert any("page.html -> ./gone/" in failure for failure in audit(tmp_path))

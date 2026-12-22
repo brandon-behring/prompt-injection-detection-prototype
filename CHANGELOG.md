@@ -28,13 +28,16 @@ Each release entry links closed audit findings (`SUBMISSION_AUDIT.md`) and closi
 - 27 links to folders, which the published site answered with 404, now point at
   the decisions index or at the folder on GitHub. `make site-audit` fails on
   such a link.
-- The pre-commit type check uses the versions of `uv.lock`.
+- The pre-commit type check uses the versions of `uv.lock` and checks the whole
+  project, as the lint job does.
 
 ### Removed
 
 - One governance record, the cover-letter template, the "Submission anchors"
-  sections, and the descriptions of the rented machines. No method or result
-  changed; see `decisions/README.md`.
+  sections, and the descriptions of the rented machines. The entries of the
+  releases 1.1.3 to 1.2.13 no longer mention that record, and the run manifests
+  under `artifacts/runpod/` still list the names of the machine descriptions.
+  No method or result changed; see `decisions/README.md`.
 
 ## [1.3.14] — 2026-05-27 {#v1-3-14}
 
@@ -1891,7 +1894,7 @@ change.
   "anti-correlated with cross-family attack class" (P1-5; propagates
   the v1.2.11 reframe already at for-hiring-managers.md:34).
 - CLAUDE.md ADR count 70 → 76; expand governance parenthetical with
-  ADR-073/074/075/076; append ADR-073 pointer after narrow-exceptions
+  ADR-073/075/076; append ADR-073 pointer after narrow-exceptions
   block; note frontmatter-completeness backfill is a fifth class
   governed by ADR-072/076 precedent (P1-2 + P1-3).
 - AGENTS.md — backport §Narrow exceptions from CLAUDE.md so
@@ -2053,8 +2056,8 @@ no methodology, model, data, compute, or result change.
 
 ### Decisions
 
-- No new ADRs. ADR-064 redaction marker tightening + AUROC table-row
-  phrasing variety land under ADR-073 Class A/B narrow-relaxation
+- No new ADRs. AUROC table-row phrasing variety lands under ADR-073
+  Class A/B narrow-relaxation
   discipline (no decision content changes; surface polish only).
 
 ## [1.2.10] — 2026-05-20 {#v1-2-10}
