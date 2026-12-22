@@ -34,10 +34,10 @@ Each release entry links closed audit findings (`SUBMISSION_AUDIT.md`) and closi
 ### Removed
 
 - One governance record, the cover-letter template, the "Submission anchors"
-  sections, and the descriptions of the rented machines. The entries of the
-  releases 1.1.3 to 1.2.13 no longer mention that record, and the run manifests
-  under `artifacts/runpod/` still list the names of the machine descriptions.
-  No method or result changed; see `decisions/README.md`.
+  sections, and the descriptions of the rented machines. Five older release
+  entries were shortened to match. The run manifests under `artifacts/runpod/`
+  still list the names of the machine descriptions. No method or result changed;
+  see `decisions/README.md`.
 
 ## [1.3.14] — 2026-05-27 {#v1-3-14}
 
