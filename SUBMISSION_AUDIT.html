@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -39,14 +39,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d5382f61a7c05c0e60b360404eaa31c2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ba607cfecd353f746fd7cd6096686cd7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,19 +80,18 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Prompt-injection classifier evaluation</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -218,15 +218,16 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./docs/site-reader-map.html">Reference</a></li><li class="breadcrumb-item"><a href="./SUBMISSION_AUDIT.html">Submission audit ledger</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./docs/site-reader-map.html">Reference</a></li><li class="breadcrumb-item"><a href="./SUBMISSION_AUDIT.html">Submission audit ledger</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -237,7 +238,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
         <div id="quarto-search" class="" title="Search"></div>
@@ -247,13 +248,10 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Entry</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Entry</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link">
@@ -276,13 +274,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Methodology guides (pick a style)</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Methodology guides (pick a style)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./WRITEUP_PAPER.html" class="sidebar-item-text sidebar-link">
@@ -309,13 +304,10 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
- <span class="menu-text">Detailed spokes (8 topics)</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Detailed spokes (8 topics)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./WRITEUP/data-decisions.html" class="sidebar-item-text sidebar-link">
@@ -370,13 +362,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Notebooks</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Notebooks</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./notebooks/01_canonical_results.html" class="sidebar-item-text sidebar-link">
@@ -405,13 +394,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Evidence + audit</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Evidence + audit</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./EVIDENCE.html" class="sidebar-item-text sidebar-link">
@@ -422,13 +408,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Reference</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Reference</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./docs/site-reader-map.html" class="sidebar-item-text sidebar-link">
@@ -463,13 +446,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">Decisions (ADRs)</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Decisions (ADRs)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./decisions/README.html" class="sidebar-item-text sidebar-link">
@@ -484,13 +464,10 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false">
- <span class="menu-text">Decisions</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Decisions</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./decisions/ADR-001-submission-deadline-and-scope-ambition.html" class="sidebar-item-text sidebar-link">
@@ -931,12 +908,6 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./decisions/ADR-074-adr-064-self-criticism-quote-redaction.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Replace verbatim self-criticism quote in ADR-064 frontmatter claim + body context with a neutral paraphrase preserving the decision</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="./decisions/ADR-075-full-ft-ood-drop-rationale-unified-narrative.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Unify the ADR-050 Revision 2 (FUSE-crash-forced-drop) and ADR-052 (methodology-load-bearing-with-crash-as-trigger) framings into a single account</span></a>
   </div>
@@ -987,7 +958,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -1069,7 +1040,6 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#claim-071---adr-071-execute-the-slug-sweep-authorized-by-adr-067-adr-068-adr-069-that-was-never-actually-completed-in-any-prior-commit" id="toc-claim-071---adr-071-execute-the-slug-sweep-authorized-by-adr-067-adr-068-adr-069-that-was-never-actually-completed-in-any-prior-commit" class="nav-link" data-scroll-target="#claim-071---adr-071-execute-the-slug-sweep-authorized-by-adr-067-adr-068-adr-069-that-was-never-actually-completed-in-any-prior-commit">CLAIM-071 - ADR-071: Execute the slug-sweep authorized by ADR-067 + ADR-068 + ADR-069 that was never actually completed in any prior commit</a></li>
   <li><a href="#claim-072---adr-072-backfill-missing-frontmatter-fields-alternatives-sections-status-headings-for-adr-051-adr-052-per-adr-067-style-narrow-relaxation-discipline" id="toc-claim-072---adr-072-backfill-missing-frontmatter-fields-alternatives-sections-status-headings-for-adr-051-adr-052-per-adr-067-style-narrow-relaxation-discipline" class="nav-link" data-scroll-target="#claim-072---adr-072-backfill-missing-frontmatter-fields-alternatives-sections-status-headings-for-adr-051-adr-052-per-adr-067-style-narrow-relaxation-discipline">CLAIM-072 - ADR-072: Backfill missing frontmatter fields + Alternatives sections + Status headings for ADR-051 + ADR-052 per ADR-067-style narrow-relaxation discipline</a></li>
   <li><a href="#claim-073---adr-073-collapse-the-four-adr-narrow-relaxation-chain-adr-067068069070-into-a-single-consolidated-immutability-rule-with-four-named-exception-classes" id="toc-claim-073---adr-073-collapse-the-four-adr-narrow-relaxation-chain-adr-067068069070-into-a-single-consolidated-immutability-rule-with-four-named-exception-classes" class="nav-link" data-scroll-target="#claim-073---adr-073-collapse-the-four-adr-narrow-relaxation-chain-adr-067068069070-into-a-single-consolidated-immutability-rule-with-four-named-exception-classes">CLAIM-073 - ADR-073: Collapse the four-ADR narrow-relaxation chain (ADR-067/068/069/070) into a single consolidated immutability rule with four named exception classes</a></li>
-  <li><a href="#claim-074---adr-074-replace-verbatim-self-criticism-quote-in-adr-064-frontmatter-claim-body-context-with-a-neutral-paraphrase-preserving-the-decision" id="toc-claim-074---adr-074-replace-verbatim-self-criticism-quote-in-adr-064-frontmatter-claim-body-context-with-a-neutral-paraphrase-preserving-the-decision" class="nav-link" data-scroll-target="#claim-074---adr-074-replace-verbatim-self-criticism-quote-in-adr-064-frontmatter-claim-body-context-with-a-neutral-paraphrase-preserving-the-decision">CLAIM-074 - ADR-074: Replace verbatim self-criticism quote in ADR-064 frontmatter claim + body context with a neutral paraphrase preserving the decision</a></li>
   <li><a href="#claim-075---adr-075-unify-the-adr-050-revision-2-fuse-crash-forced-drop-and-adr-052-methodology-load-bearing-with-crash-as-trigger-framings-into-a-single-account" id="toc-claim-075---adr-075-unify-the-adr-050-revision-2-fuse-crash-forced-drop-and-adr-052-methodology-load-bearing-with-crash-as-trigger-framings-into-a-single-account" class="nav-link" data-scroll-target="#claim-075---adr-075-unify-the-adr-050-revision-2-fuse-crash-forced-drop-and-adr-052-methodology-load-bearing-with-crash-as-trigger-framings-into-a-single-account">CLAIM-075 - ADR-075: Unify the ADR-050 Revision 2 (FUSE-crash-forced-drop) and ADR-052 (methodology-load-bearing-with-crash-as-trigger) framings into a single account</a></li>
   <li><a href="#claim-076---adr-076-backfill-superseded_by-on-adr-046-adr-054-adr-061-adr-062-closing_commit-on-adr-071-075-per-adr-072-frontmatter-backfill-discipline" id="toc-claim-076---adr-076-backfill-superseded_by-on-adr-046-adr-054-adr-061-adr-062-closing_commit-on-adr-071-075-per-adr-072-frontmatter-backfill-discipline" class="nav-link" data-scroll-target="#claim-076---adr-076-backfill-superseded_by-on-adr-046-adr-054-adr-061-adr-062-closing_commit-on-adr-071-075-per-adr-072-frontmatter-backfill-discipline">CLAIM-076 - ADR-076: Backfill superseded_by on ADR-046 + ADR-054 + ADR-061 (→ ADR-062) + closing_commit on ADR-071-075 per ADR-072 frontmatter-backfill discipline</a></li>
   <li><a href="#claim-077---adr-077-backfill-supersession-back-links-quote-octal-risk-yaml-integer-fields-in-adr-007-adr-015-adr-018-adr-021-adr-052-frontmatter-per-adr-076-frontmatter-backfill-discipline" id="toc-claim-077---adr-077-backfill-supersession-back-links-quote-octal-risk-yaml-integer-fields-in-adr-007-adr-015-adr-018-adr-021-adr-052-frontmatter-per-adr-076-frontmatter-backfill-discipline" class="nav-link" data-scroll-target="#claim-077---adr-077-backfill-supersession-back-links-quote-octal-risk-yaml-integer-fields-in-adr-007-adr-015-adr-018-adr-021-adr-052-frontmatter-per-adr-076-frontmatter-backfill-discipline">CLAIM-077 - ADR-077: Backfill supersession back-links + quote octal-risk YAML integer fields in ADR-007 + ADR-015 + ADR-018 + ADR-021 + ADR-052 frontmatter per ADR-076 frontmatter-backfill discipline</a></li>
@@ -1083,7 +1053,7 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./docs/site-reader-map.html">Reference</a></li><li class="breadcrumb-item"><a href="./SUBMISSION_AUDIT.html">Submission audit ledger</a></li></ol></nav></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./docs/site-reader-map.html">Reference</a></li><li class="breadcrumb-item"><a href="./SUBMISSION_AUDIT.html">Submission audit ledger</a></li></ol></nav></header>
 
 
 
@@ -1545,48 +1515,42 @@ ul.task-list li input[type="checkbox"] {
 <td>ba342c7</td>
 </tr>
 <tr class="even">
-<td>CLAIM-074</td>
-<td><a href="./decisions/ADR-074-adr-064-self-criticism-quote-redaction.html">ADR-074</a></td>
-<td>Accepted</td>
-<td>14f0c05</td>
-</tr>
-<tr class="odd">
 <td>CLAIM-075</td>
 <td><a href="./decisions/ADR-075-full-ft-ood-drop-rationale-unified-narrative.html">ADR-075</a></td>
 <td>Accepted</td>
 <td>428971c</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>CLAIM-076</td>
 <td><a href="./decisions/ADR-076-superseded-by-and-closing-commit-frontmatter-backfill.html">ADR-076</a></td>
 <td>Accepted</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>CLAIM-077</td>
 <td><a href="./decisions/ADR-077-supersession-backlink-and-frontmatter-octal-quoting-backfill.html">ADR-077</a></td>
 <td>Accepted</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>CLAIM-078</td>
 <td><a href="./decisions/ADR-078-executive-summary-absorbed-into-readme.html">ADR-078</a></td>
 <td>Accepted</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>CLAIM-079</td>
 <td><a href="./decisions/ADR-079-two-guide-reader-architecture.html">ADR-079</a></td>
 <td>Accepted</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>CLAIM-080</td>
 <td><a href="./decisions/ADR-080-reviewer-url-pin-numeric-correction-adr-078-079.html">ADR-080</a></td>
 <td>Accepted</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>CLAIM-081</td>
 <td><a href="./decisions/ADR-081-frontmatter-status-field-split-narrow-relaxation.html">ADR-081</a></td>
 <td>Accepted</td>
@@ -2233,7 +2197,7 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Source</strong>: transcripts/2026-05-19__v1-2-0-writeup-clarity-and-consistency.md (private; emailed at submission)</p>
 <p><strong>Closing commit/ADR</strong>: v1.2.0</p>
 <p><strong>Claim</strong></p>
-<p>Post-v1.1.3 user review (ADR-062 baseline) surfaced that the Quarto writeup needed a hiring-manager clarity pass: jargon density, plot-interpretation cues, and table-context framing were under-served. User expansion: ensure consistency across README and other documentation surfaces. [Verbatim wording redacted per ADR-074.] Three /exploring-options rounds locked: heavy/fresh pass (not light/ medium); commit doc-agent ADR-062 work as v1.1.3 baseline; DeBERTa null-result lives as RESULTS §1B callout (NOT a new F6 figure); hiring-manager landing = new standalone page; spoke density = light signpost + Result-bolding; figure refinements = prose + SVG axis-label fixes; sub-commits = logical (6 commits); full-repo audit + 3-stage release shape (v1.1.3 baseline + v1.1.4 consistency-only + v1.2.0 heavy pass); ADR-063 fact-correction via CHANGELOG postscript + this ADR §D narrative flag (lightest ceremony respecting the project ADR-discipline per CLAUDE.md “ADRs are immutable; supersede via new ADR”); markdown-link-checker pre-commit prophylaxis (CI only; no local pre-commit hook to avoid contributor friction); no companion technical-reviewer landing page (READING_GUIDE.md already serves that role). The 3-audit findings + locked decisions produce a ~5.5-hour 6-commit heavy pass on top of ADR-062’s structural rewrite. The pass adds reviewer-facing clarity polish (jargon glossing invariant + spoke skim signposts + table/plot context + DeBERTa §1B + figure caption + SVG axis-label refinements + hiring-manager landing) AND documentation-wide consistency invariants (canonical terminology table + project-ADR-discipline-immutable broken-slug-ref + cumulative-cost-figure flag for 5 prior ADRs).</p>
+<p>Post-v1.1.3 user review (ADR-062 baseline) surfaced that the Quarto writeup needed a hiring-manager clarity pass: jargon density, plot-interpretation cues, and table-context framing were under-served. User expansion: ensure consistency across README and other documentation surfaces. Three /exploring-options rounds locked: heavy/fresh pass (not light/ medium); commit doc-agent ADR-062 work as v1.1.3 baseline; DeBERTa null-result lives as RESULTS §1B callout (NOT a new F6 figure); hiring-manager landing = new standalone page; spoke density = light signpost + Result-bolding; figure refinements = prose + SVG axis-label fixes; sub-commits = logical (6 commits); full-repo audit + 3-stage release shape (v1.1.3 baseline + v1.1.4 consistency-only + v1.2.0 heavy pass); ADR-063 fact-correction via CHANGELOG postscript + this ADR §D narrative flag (lightest ceremony respecting the project ADR-discipline per CLAUDE.md “ADRs are immutable; supersede via new ADR”); markdown-link-checker pre-commit prophylaxis (CI only; no local pre-commit hook to avoid contributor friction); no companion technical-reviewer landing page (READING_GUIDE.md already serves that role). The 3-audit findings + locked decisions produce a ~5.5-hour 6-commit heavy pass on top of ADR-062’s structural rewrite. The pass adds reviewer-facing clarity polish (jargon glossing invariant + spoke skim signposts + table/plot context + DeBERTa §1B + figure caption + SVG axis-label refinements + hiring-manager landing) AND documentation-wide consistency invariants (canonical terminology table + project-ADR-discipline-immutable broken-slug-ref + cumulative-cost-figure flag for 5 prior ADRs).</p>
 <p><strong>Acceptance criterion</strong></p>
 <p>At v1.2.0 close: <code>docs/for-hiring-managers.md</code> exists (~250 words; 4-question format: problem / found / trust / candidate-thinking) and is reachable from the navbar Reference dropdown + the <code>index.qmd</code> “Read Next” section. The READING_GUIDE.md technical-reviewer path is named <code>#technical-reviewer-path</code> for anchor linkage from the hiring-manager page. <code>RESULTS.md</code> §1B between §1 Primary Table and §2 Paired Comparison carries the DeBERTa ablation per-strategy table + “what §1B says / does not say” pair + backbone-dominant interpretation; the <code>WRITEUP/limitations-and-future-work.md:161</code> link to RESULTS §1B resolves cleanly. The 5 reviewer-facing figures (F1-F5) have self-documenting axis labels + sublegends (regenerated via <code>make render-figures</code>); RESULTS.md figure captions match the audit gap fixes (F1 random-floor explanation; F2 axis + CIs-crossing-zero cue; F3 N/A explanation; F4 subpanel mapping; F5 ECE/Brier gloss). All 8 <code>WRITEUP/*.md</code> spokes carry a “How to read this spoke” blockquote + <code>**Result**</code> bold prefixes on existing summary sentences. <code>docs/GLOSSARY.md</code> carries the canonical-terminology table from §C below plus 3+ new entries (<code>confound</code>, <code>ablation</code>, <code>detector</code> clarifier note). <code>decisions/library_imports.md</code> carries the deferred-from-v1.1.2-Phase-B entry for <code>src/inference/windowed.py</code>. <code>NEXT_STEPS.md</code> §1.10 status reflects v1.2.0 landing. <code>CHANGELOG.md</code> [1.2.0] entry exists with the 6-commit cadence narrative + ADR-064 cross-ref + corrected ADR slug refs. <code>SUBMISSION_AUDIT.md</code> regenerates clean with 64 CLAIM rows. CI markdown-link-checker (lychee; added at v1.1.4) passes on the v1.2.0 push.</p>
 </section>
@@ -2327,16 +2291,6 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Acceptance criterion</strong></p>
 <p>decisions/README.md §Lifecycle (or equivalent) cites ADR-073 as the canonical immutability rule reference; ADRs 067-070 remain reachable but are no longer cited as the prospective rule. New contributors learn one rule with four classes instead of one rule + four patches. CLAUDE.md immutability section simplified to cite ADR-073.</p>
 </section>
-<section id="claim-074---adr-074-replace-verbatim-self-criticism-quote-in-adr-064-frontmatter-claim-body-context-with-a-neutral-paraphrase-preserving-the-decision" class="level3 ledger-detail">
-<h3 class="anchored" data-anchor-id="claim-074---adr-074-replace-verbatim-self-criticism-quote-in-adr-064-frontmatter-claim-body-context-with-a-neutral-paraphrase-preserving-the-decision">CLAIM-074 - <a href="./decisions/ADR-074-adr-064-self-criticism-quote-redaction.html">ADR-074</a>: Replace verbatim self-criticism quote in ADR-064 frontmatter claim + body context with a neutral paraphrase preserving the decision</h3>
-<p><strong>Status</strong>: Accepted</p>
-<p><strong>Source</strong>: 2026-05-20 audit hiring-manager-curious risk finding — the single most embarrassing string in decisions/ sits in a publicly rendered ADR. Verbatim quote preserved privately in the transcript file (gitignored, emailed separately at submission).</p>
-<p><strong>Closing commit/ADR</strong>: 14f0c05</p>
-<p><strong>Claim</strong></p>
-<p>ADR-064 (“writeup-hiring-manager-clarity-and-consistency-pass”) has a title slug that explicitly contains “hiring-manager-clarity” — a curious reviewer who searches the candidate’s profile + the keyword “hiring-manager” lands on this ADR. The frontmatter <code>claim:</code> field (lines 9-16) and body §A Context (lines 105-110) contain a verbatim user-feedback quote that includes the phrase “doesn’t demonstrate clear thought” — an embarrassing self-assessment string surviving in an immutable record that any hiring manager wandering into decisions/ will see. The decision context (what changed and why) survives intact without the verbatim quote. This ADR replaces the verbatim quote with a neutral paraphrase per ADR-073 Class A / Class B-adjacent narrow-relaxation discipline (no decision content changes; reader experience strictly improved).</p>
-<p><strong>Acceptance criterion</strong></p>
-<p><code>grep "doesn't demonstrate clear thought" decisions/ADR-064-*.md</code> returns 0 matches. ADR-064’s claim + body context narrate the decision provenance without the verbatim self-criticism phrase. ADR-064’s actual decisions (B1-B6, C1-C2, D1, E1-E5) remain unchanged. The transcript file (private) preserves the original verbatim user feedback for audit-trail completeness.</p>
-</section>
 <section id="claim-075---adr-075-unify-the-adr-050-revision-2-fuse-crash-forced-drop-and-adr-052-methodology-load-bearing-with-crash-as-trigger-framings-into-a-single-account" class="level3 ledger-detail">
 <h3 class="anchored" data-anchor-id="claim-075---adr-075-unify-the-adr-050-revision-2-fuse-crash-forced-drop-and-adr-052-methodology-load-bearing-with-crash-as-trigger-framings-into-a-single-account">CLAIM-075 - <a href="./decisions/ADR-075-full-ft-ood-drop-rationale-unified-narrative.html">ADR-075</a>: Unify the ADR-050 Revision 2 (FUSE-crash-forced-drop) and ADR-052 (methodology-load-bearing-with-crash-as-trigger) framings into a single account</h3>
 <p><strong>Status</strong>: Accepted</p>
@@ -2353,9 +2307,9 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Source</strong>: REPO_AUDIT_2026-05-21.md §P1-6 (ADR-062 missing superseded_by back-links) + §P2 (ADR-071-075 empty closing_commit). SHAs verified via <code>git log --oneline --diff-filter=A -- "decisions/ADR-&lt;NNN&gt;-*.md"</code> for the file-introduction commit of each ADR. ADR-072 precedent applied to the back-link + closing_commit-backfill axis.</p>
 <p><strong>Closing commit/ADR</strong>: <em>Not recorded.</em></p>
 <p><strong>Claim</strong></p>
-<p>ADR-062 (Quarto writeup clarity + canonical figures, v1.2.0) declares <code>supersedes: [ADR-046, ADR-054, ADR-061]</code> in its frontmatter (line 29) but the inverse links are missing — ADR-046 has empty <code>superseded_by:</code>, ADR-054 has <code>superseded_by: []</code>, ADR-061 has <code>superseded_by: []</code>. The supersession-chain forward links are correct; the back-links are stale. Separately, ADR-071 through ADR-075 (all 2026-05-20 governance ADRs) ship with empty <code>closing_commit:</code> frontmatter fields though the ADR-072 precedent (closing_commit <code>8105f37</code>) establishes that closing_commit population is governance-relevant audit-trail data. REPO_AUDIT_2026-05-21.md §P1-6 + §P2 (ADR-071-075 empty closing_commit) surface both gaps. This ADR treats the empty-back-link + empty-closing_commit gaps as the same frontmatter-backfill narrow-relaxation class established by ADR-072 (extending the ADR-067-070 chain). Populates: (a) ADR-046 + ADR-054 + ADR-061 <code>superseded_by: ["062"]</code> to mirror ADR-062’s forward declaration; (b) ADR-071-075 <code>closing_commit:</code> with the verified SHAs from git log (ADR-071 = <code>37c2b32</code>, ADR-072 = <code>8105f37</code>, ADR-073 = <code>ba342c7</code>, ADR-074 = <code>14f0c05</code>, ADR-075 = <code>428971c</code>). No decision content changes; only audit-trail completeness is restored.</p>
+<p>ADR-062 (Quarto writeup clarity + canonical figures, v1.2.0) declares <code>supersedes: [ADR-046, ADR-054, ADR-061]</code> in its frontmatter (line 29) but the inverse links are missing — ADR-046 has empty <code>superseded_by:</code>, ADR-054 has <code>superseded_by: []</code>, ADR-061 has <code>superseded_by: []</code>. The supersession-chain forward links are correct; the back-links are stale. Separately, ADR-071 through ADR-075 (all 2026-05-20 governance ADRs) ship with empty <code>closing_commit:</code> frontmatter fields though the ADR-072 precedent (closing_commit <code>8105f37</code>) establishes that closing_commit population is governance-relevant audit-trail data. REPO_AUDIT_2026-05-21.md §P1-6 + §P2 (ADR-071-075 empty closing_commit) surface both gaps. This ADR treats the empty-back-link + empty-closing_commit gaps as the same frontmatter-backfill narrow-relaxation class established by ADR-072 (extending the ADR-067-070 chain). Populates: (a) ADR-046 + ADR-054 + ADR-061 <code>superseded_by: ["062"]</code> to mirror ADR-062’s forward declaration; (b) ADR-071-075 <code>closing_commit:</code> with the verified SHAs from git log (ADR-071 = <code>37c2b32</code>, ADR-072 = <code>8105f37</code>, ADR-073 = <code>ba342c7</code>, ADR-075 = <code>428971c</code>). No decision content changes; only audit-trail completeness is restored.</p>
 <p><strong>Acceptance criterion</strong></p>
-<p><code>grep '^superseded_by' decisions/ADR-046-*.md decisions/ADR-054-*.md decisions/ADR-061-*.md</code> shows three <code>["062"]</code> values (was empty/[]). <code>grep '^closing_commit' decisions/ADR-071-*.md decisions/ADR-072-*.md decisions/ADR-073-*.md decisions/ADR-074-*.md decisions/ADR-075-*.md</code> shows five populated SHAs (was empty). <code>scripts/regenerate_audit.py --check</code> passes after the backfill with 76 CLAIM rows (ADR-076 added).</p>
+<p><code>grep '^superseded_by' decisions/ADR-046-*.md decisions/ADR-054-*.md decisions/ADR-061-*.md</code> shows three <code>["062"]</code> values (was empty/[]). <code>grep '^closing_commit' decisions/ADR-071-*.md decisions/ADR-072-*.md decisions/ADR-073-*.md decisions/ADR-075-*.md</code> shows four populated SHAs (was empty). <code>scripts/regenerate_audit.py --check</code> passes after the backfill with 76 CLAIM rows (ADR-076 added).</p>
 </section>
 <section id="claim-077---adr-077-backfill-supersession-back-links-quote-octal-risk-yaml-integer-fields-in-adr-007-adr-015-adr-018-adr-021-adr-052-frontmatter-per-adr-076-frontmatter-backfill-discipline" class="level3 ledger-detail">
 <h3 class="anchored" data-anchor-id="claim-077---adr-077-backfill-supersession-back-links-quote-octal-risk-yaml-integer-fields-in-adr-007-adr-015-adr-018-adr-021-adr-052-frontmatter-per-adr-076-frontmatter-backfill-discipline">CLAIM-077 - <a href="./decisions/ADR-077-supersession-backlink-and-frontmatter-octal-quoting-backfill.html">ADR-077</a>: Backfill supersession back-links + quote octal-risk YAML integer fields in ADR-007 + ADR-015 + ADR-018 + ADR-021 + ADR-052 frontmatter per ADR-076 frontmatter-backfill discipline</h3>
@@ -2487,11 +2441,30 @@ ul.task-list li input[type="checkbox"] {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2505,8 +2478,70 @@ ul.task-list li input[type="checkbox"] {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2520,6 +2555,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2682,44 +2718,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2817,6 +2863,9 @@ ul.task-list li input[type="checkbox"] {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

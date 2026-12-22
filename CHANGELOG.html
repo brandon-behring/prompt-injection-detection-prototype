@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -39,14 +39,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d5382f61a7c05c0e60b360404eaa31c2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ba607cfecd353f746fd7cd6096686cd7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,19 +80,18 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Prompt-injection classifier evaluation</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -218,15 +218,16 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -237,7 +238,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
         <div id="quarto-search" class="" title="Search"></div>
@@ -247,13 +248,10 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Entry</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Entry</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link">
@@ -276,13 +274,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Methodology guides (pick a style)</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Methodology guides (pick a style)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./WRITEUP_PAPER.html" class="sidebar-item-text sidebar-link">
@@ -309,13 +304,10 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
- <span class="menu-text">Detailed spokes (8 topics)</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Detailed spokes (8 topics)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./WRITEUP/data-decisions.html" class="sidebar-item-text sidebar-link">
@@ -370,13 +362,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Notebooks</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Notebooks</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./notebooks/01_canonical_results.html" class="sidebar-item-text sidebar-link">
@@ -405,13 +394,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Evidence + audit</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Evidence + audit</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./EVIDENCE.html" class="sidebar-item-text sidebar-link">
@@ -422,13 +408,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Reference</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Reference</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./docs/site-reader-map.html" class="sidebar-item-text sidebar-link">
@@ -463,13 +446,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">Decisions (ADRs)</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Decisions (ADRs)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./decisions/README.html" class="sidebar-item-text sidebar-link">
@@ -484,13 +464,10 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false">
- <span class="menu-text">Decisions</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Decisions</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./decisions/ADR-001-submission-deadline-and-scope-ambition.html" class="sidebar-item-text sidebar-link">
@@ -931,12 +908,6 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./decisions/ADR-074-adr-064-self-criticism-quote-redaction.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Replace verbatim self-criticism quote in ADR-064 frontmatter claim + body context with a neutral paraphrase preserving the decision</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="./decisions/ADR-075-full-ft-ood-drop-rationale-unified-narrative.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Unify the ADR-050 Revision 2 (FUSE-crash-forced-drop) and ADR-052 (methodology-load-bearing-with-crash-as-trigger) framings into a single account</span></a>
   </div>
@@ -987,14 +958,18 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
   <li><a href="#changelog-prompt-injection-detection-prototype" id="toc-changelog-prompt-injection-detection-prototype" class="nav-link active" data-scroll-target="#changelog-prompt-injection-detection-prototype">Changelog — prompt-injection-detection-prototype</a>
   <ul class="collapse">
   <li><a href="#versioning-convention" id="toc-versioning-convention" class="nav-link" data-scroll-target="#versioning-convention">Versioning convention</a></li>
-  <li><a href="#unreleased" id="toc-unreleased" class="nav-link" data-scroll-target="#unreleased">[Unreleased]</a></li>
+  <li><a href="#unreleased" id="toc-unreleased" class="nav-link" data-scroll-target="#unreleased">[Unreleased]</a>
+  <ul class="collapse">
+  <li><a href="#changed" id="toc-changed" class="nav-link" data-scroll-target="#changed">Changed</a></li>
+  <li><a href="#removed" id="toc-removed" class="nav-link" data-scroll-target="#removed">Removed</a></li>
+  </ul></li>
   <li><a href="#v1-3-14" id="toc-v1-3-14" class="nav-link" data-scroll-target="#v1-3-14">[1.3.14] — 2026-05-27</a>
   <ul class="collapse">
   <li><a href="#mypy-strict-variance-5-errors-0" id="toc-mypy-strict-variance-5-errors-0" class="nav-link" data-scroll-target="#mypy-strict-variance-5-errors-0">mypy –strict variance (5 errors → 0)</a></li>
@@ -1008,14 +983,14 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#gate-severity" id="toc-gate-severity" class="nav-link" data-scroll-target="#gate-severity">Gate severity</a></li>
   <li><a href="#tests" id="toc-tests" class="nav-link" data-scroll-target="#tests">Tests</a></li>
   <li><a href="#round-14-ledger-reference" id="toc-round-14-ledger-reference" class="nav-link" data-scroll-target="#round-14-ledger-reference">Round 14 ledger reference</a></li>
-  <li><a href="#changed" id="toc-changed" class="nav-link" data-scroll-target="#changed">Changed</a></li>
+  <li><a href="#changed-1" id="toc-changed-1" class="nav-link" data-scroll-target="#changed-1">Changed</a></li>
   <li><a href="#audit-driven-filed-concurrent-with-v1.3.13-tag" id="toc-audit-driven-filed-concurrent-with-v1.3.13-tag" class="nav-link" data-scroll-target="#audit-driven-filed-concurrent-with-v1.3.13-tag">Audit-driven (filed concurrent with v1.3.13 tag)</a></li>
   <li><a href="#updated" id="toc-updated" class="nav-link" data-scroll-target="#updated">Updated</a></li>
   <li><a href="#co-authored-by" id="toc-co-authored-by" class="nav-link" data-scroll-target="#co-authored-by">Co-Authored-By</a></li>
   </ul></li>
   <li><a href="#v1-3-12" id="toc-v1-3-12" class="nav-link" data-scroll-target="#v1-3-12">[1.3.12] — 2026-05-26</a>
   <ul class="collapse">
-  <li><a href="#changed-1" id="toc-changed-1" class="nav-link" data-scroll-target="#changed-1">Changed</a></li>
+  <li><a href="#changed-2" id="toc-changed-2" class="nav-link" data-scroll-target="#changed-2">Changed</a></li>
   <li><a href="#audit-driven-filed-concurrent-with-v1.3.12-tag" id="toc-audit-driven-filed-concurrent-with-v1.3.12-tag" class="nav-link" data-scroll-target="#audit-driven-filed-concurrent-with-v1.3.12-tag">Audit-driven (filed concurrent with v1.3.12 tag)</a></li>
   <li><a href="#updated-1" id="toc-updated-1" class="nav-link" data-scroll-target="#updated-1">Updated</a></li>
   <li><a href="#co-authored-by-1" id="toc-co-authored-by-1" class="nav-link" data-scroll-target="#co-authored-by-1">Co-Authored-By</a></li>
@@ -1023,14 +998,14 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#v1-3-11" id="toc-v1-3-11" class="nav-link" data-scroll-target="#v1-3-11">[1.3.11] — 2026-05-26</a>
   <ul class="collapse">
   <li><a href="#added" id="toc-added" class="nav-link" data-scroll-target="#added">Added</a></li>
-  <li><a href="#changed-2" id="toc-changed-2" class="nav-link" data-scroll-target="#changed-2">Changed</a></li>
+  <li><a href="#changed-3" id="toc-changed-3" class="nav-link" data-scroll-target="#changed-3">Changed</a></li>
   <li><a href="#updated-2" id="toc-updated-2" class="nav-link" data-scroll-target="#updated-2">Updated</a></li>
   <li><a href="#co-authored-by-2" id="toc-co-authored-by-2" class="nav-link" data-scroll-target="#co-authored-by-2">Co-Authored-By</a></li>
   </ul></li>
   <li><a href="#v1-3-10" id="toc-v1-3-10" class="nav-link" data-scroll-target="#v1-3-10">[1.3.10] — 2026-05-26</a>
   <ul class="collapse">
   <li><a href="#fixed" id="toc-fixed" class="nav-link" data-scroll-target="#fixed">Fixed</a></li>
-  <li><a href="#changed-3" id="toc-changed-3" class="nav-link" data-scroll-target="#changed-3">Changed</a></li>
+  <li><a href="#changed-4" id="toc-changed-4" class="nav-link" data-scroll-target="#changed-4">Changed</a></li>
   <li><a href="#added-1" id="toc-added-1" class="nav-link" data-scroll-target="#added-1">Added</a></li>
   <li><a href="#updated-3" id="toc-updated-3" class="nav-link" data-scroll-target="#updated-3">Updated</a></li>
   <li><a href="#co-authored-by-3" id="toc-co-authored-by-3" class="nav-link" data-scroll-target="#co-authored-by-3">Co-Authored-By</a></li>
@@ -1045,20 +1020,20 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#v1-3-8" id="toc-v1-3-8" class="nav-link" data-scroll-target="#v1-3-8">[1.3.8] — 2026-05-26</a>
   <ul class="collapse">
   <li><a href="#added-2" id="toc-added-2" class="nav-link" data-scroll-target="#added-2">Added</a></li>
-  <li><a href="#changed-4" id="toc-changed-4" class="nav-link" data-scroll-target="#changed-4">Changed</a></li>
+  <li><a href="#changed-5" id="toc-changed-5" class="nav-link" data-scroll-target="#changed-5">Changed</a></li>
   <li><a href="#updated-5" id="toc-updated-5" class="nav-link" data-scroll-target="#updated-5">Updated</a></li>
   <li><a href="#co-authored-by-5" id="toc-co-authored-by-5" class="nav-link" data-scroll-target="#co-authored-by-5">Co-Authored-By</a></li>
   </ul></li>
   <li><a href="#v1-3-7" id="toc-v1-3-7" class="nav-link" data-scroll-target="#v1-3-7">[1.3.7] — 2026-05-25</a>
   <ul class="collapse">
   <li><a href="#added-3" id="toc-added-3" class="nav-link" data-scroll-target="#added-3">Added</a></li>
-  <li><a href="#changed-5" id="toc-changed-5" class="nav-link" data-scroll-target="#changed-5">Changed</a></li>
+  <li><a href="#changed-6" id="toc-changed-6" class="nav-link" data-scroll-target="#changed-6">Changed</a></li>
   <li><a href="#updated-6" id="toc-updated-6" class="nav-link" data-scroll-target="#updated-6">Updated</a></li>
   <li><a href="#co-authored-by-6" id="toc-co-authored-by-6" class="nav-link" data-scroll-target="#co-authored-by-6">Co-Authored-By</a></li>
   </ul></li>
   <li><a href="#v1-3-6" id="toc-v1-3-6" class="nav-link" data-scroll-target="#v1-3-6">[1.3.6] — 2026-05-25</a>
   <ul class="collapse">
-  <li><a href="#changed-6" id="toc-changed-6" class="nav-link" data-scroll-target="#changed-6">Changed</a></li>
+  <li><a href="#changed-7" id="toc-changed-7" class="nav-link" data-scroll-target="#changed-7">Changed</a></li>
   <li><a href="#verified" id="toc-verified" class="nav-link" data-scroll-target="#verified">Verified</a></li>
   <li><a href="#updated-7" id="toc-updated-7" class="nav-link" data-scroll-target="#updated-7">Updated</a></li>
   <li><a href="#co-authored-by-7" id="toc-co-authored-by-7" class="nav-link" data-scroll-target="#co-authored-by-7">Co-Authored-By</a></li>
@@ -1066,7 +1041,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#v1-3-5" id="toc-v1-3-5" class="nav-link" data-scroll-target="#v1-3-5">[1.3.5] — 2026-05-24</a>
   <ul class="collapse">
   <li><a href="#added-4" id="toc-added-4" class="nav-link" data-scroll-target="#added-4">Added</a></li>
-  <li><a href="#changed-7" id="toc-changed-7" class="nav-link" data-scroll-target="#changed-7">Changed</a></li>
+  <li><a href="#changed-8" id="toc-changed-8" class="nav-link" data-scroll-target="#changed-8">Changed</a></li>
   <li><a href="#verified-1" id="toc-verified-1" class="nav-link" data-scroll-target="#verified-1">Verified</a></li>
   <li><a href="#updated-8" id="toc-updated-8" class="nav-link" data-scroll-target="#updated-8">Updated</a></li>
   <li><a href="#co-authored-by-8" id="toc-co-authored-by-8" class="nav-link" data-scroll-target="#co-authored-by-8">Co-Authored-By</a></li>
@@ -1103,8 +1078,8 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#root-cause-for-restructure" id="toc-root-cause-for-restructure" class="nav-link" data-scroll-target="#root-cause-for-restructure">Root cause for restructure</a></li>
   <li><a href="#added-4-sub-prs-into-releasev1.3.0" id="toc-added-4-sub-prs-into-releasev1.3.0" class="nav-link" data-scroll-target="#added-4-sub-prs-into-releasev1.3.0">Added (4 sub-PRs into release/v1.3.0)</a></li>
-  <li><a href="#changed-8" id="toc-changed-8" class="nav-link" data-scroll-target="#changed-8">Changed</a></li>
-  <li><a href="#removed" id="toc-removed" class="nav-link" data-scroll-target="#removed">Removed</a></li>
+  <li><a href="#changed-9" id="toc-changed-9" class="nav-link" data-scroll-target="#changed-9">Changed</a></li>
+  <li><a href="#removed-1" id="toc-removed-1" class="nav-link" data-scroll-target="#removed-1">Removed</a></li>
   <li><a href="#governance" id="toc-governance" class="nav-link" data-scroll-target="#governance">Governance</a></li>
   <li><a href="#audit-tool-family-fired-correctly" id="toc-audit-tool-family-fired-correctly" class="nav-link" data-scroll-target="#audit-tool-family-fired-correctly">Audit-tool family fired correctly</a></li>
   <li><a href="#out-of-scope-deferred" id="toc-out-of-scope-deferred" class="nav-link" data-scroll-target="#out-of-scope-deferred">Out of scope (deferred)</a></li>
@@ -1112,13 +1087,13 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#v1-2-16" id="toc-v1-2-16" class="nav-link" data-scroll-target="#v1-2-16">[1.2.16] — 2026-05-21</a>
   <ul class="collapse">
-  <li><a href="#changed-9" id="toc-changed-9" class="nav-link" data-scroll-target="#changed-9">Changed</a></li>
+  <li><a href="#changed-10" id="toc-changed-10" class="nav-link" data-scroll-target="#changed-10">Changed</a></li>
   <li><a href="#sub-commits" id="toc-sub-commits" class="nav-link" data-scroll-target="#sub-commits">Sub-commits</a></li>
   </ul></li>
   <li><a href="#v1-2-15" id="toc-v1-2-15" class="nav-link" data-scroll-target="#v1-2-15">[1.2.15] — 2026-05-21</a>
   <ul class="collapse">
   <li><a href="#added-7" id="toc-added-7" class="nav-link" data-scroll-target="#added-7">Added</a></li>
-  <li><a href="#changed-10" id="toc-changed-10" class="nav-link" data-scroll-target="#changed-10">Changed</a></li>
+  <li><a href="#changed-11" id="toc-changed-11" class="nav-link" data-scroll-target="#changed-11">Changed</a></li>
   <li><a href="#visual-recheck-on-v1.2.14-no-commit-inline-summary" id="toc-visual-recheck-on-v1.2.14-no-commit-inline-summary" class="nav-link" data-scroll-target="#visual-recheck-on-v1.2.14-no-commit-inline-summary">Visual recheck on v1.2.14 (no commit; inline summary)</a></li>
   <li><a href="#audit-tool-development-note" id="toc-audit-tool-development-note" class="nav-link" data-scroll-target="#audit-tool-development-note">Audit-tool development note</a></li>
   <li><a href="#v1.2.15-sub-commits" id="toc-v1.2.15-sub-commits" class="nav-link" data-scroll-target="#v1.2.15-sub-commits">v1.2.15 sub-commits</a></li>
@@ -1126,29 +1101,29 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#v1-2-14" id="toc-v1-2-14" class="nav-link" data-scroll-target="#v1-2-14">[1.2.14] — 2026-05-21</a>
   <ul class="collapse">
   <li><a href="#added-8" id="toc-added-8" class="nav-link" data-scroll-target="#added-8">Added</a></li>
-  <li><a href="#changed-11" id="toc-changed-11" class="nav-link" data-scroll-target="#changed-11">Changed</a></li>
+  <li><a href="#changed-12" id="toc-changed-12" class="nav-link" data-scroll-target="#changed-12">Changed</a></li>
   <li><a href="#v1.2.14-sub-commits" id="toc-v1.2.14-sub-commits" class="nav-link" data-scroll-target="#v1.2.14-sub-commits">v1.2.14 sub-commits</a></li>
   </ul></li>
   <li><a href="#v1-2-13" id="toc-v1-2-13" class="nav-link" data-scroll-target="#v1-2-13">[1.2.13] — 2026-05-21</a>
   <ul class="collapse">
   <li><a href="#added-9" id="toc-added-9" class="nav-link" data-scroll-target="#added-9">Added</a></li>
-  <li><a href="#changed-12" id="toc-changed-12" class="nav-link" data-scroll-target="#changed-12">Changed</a></li>
+  <li><a href="#changed-13" id="toc-changed-13" class="nav-link" data-scroll-target="#changed-13">Changed</a></li>
   <li><a href="#deferred-out-of-v1.2.13-scope" id="toc-deferred-out-of-v1.2.13-scope" class="nav-link" data-scroll-target="#deferred-out-of-v1.2.13-scope">Deferred (out of v1.2.13 scope)</a></li>
   <li><a href="#sequence" id="toc-sequence" class="nav-link" data-scroll-target="#sequence">Sequence</a></li>
   </ul></li>
   <li><a href="#v1-2-12" id="toc-v1-2-12" class="nav-link" data-scroll-target="#v1-2-12">[1.2.12] — 2026-05-21</a>
   <ul class="collapse">
-  <li><a href="#changed-13" id="toc-changed-13" class="nav-link" data-scroll-target="#changed-13">Changed</a></li>
+  <li><a href="#changed-14" id="toc-changed-14" class="nav-link" data-scroll-target="#changed-14">Changed</a></li>
   <li><a href="#decisions" id="toc-decisions" class="nav-link" data-scroll-target="#decisions">Decisions</a></li>
   </ul></li>
   <li><a href="#v1-2-11" id="toc-v1-2-11" class="nav-link" data-scroll-target="#v1-2-11">[1.2.11] — 2026-05-20</a>
   <ul class="collapse">
-  <li><a href="#changed-14" id="toc-changed-14" class="nav-link" data-scroll-target="#changed-14">Changed</a></li>
+  <li><a href="#changed-15" id="toc-changed-15" class="nav-link" data-scroll-target="#changed-15">Changed</a></li>
   <li><a href="#decisions-1" id="toc-decisions-1" class="nav-link" data-scroll-target="#decisions-1">Decisions</a></li>
   </ul></li>
   <li><a href="#v1-2-10" id="toc-v1-2-10" class="nav-link" data-scroll-target="#v1-2-10">[1.2.10] — 2026-05-20</a>
   <ul class="collapse">
-  <li><a href="#changed-15" id="toc-changed-15" class="nav-link" data-scroll-target="#changed-15">Changed</a></li>
+  <li><a href="#changed-16" id="toc-changed-16" class="nav-link" data-scroll-target="#changed-16">Changed</a></li>
   <li><a href="#decisions-2" id="toc-decisions-2" class="nav-link" data-scroll-target="#decisions-2">Decisions</a></li>
   </ul></li>
   <li><a href="#v1-2-9" id="toc-v1-2-9" class="nav-link" data-scroll-target="#v1-2-9">[1.2.9] — 2026-05-20</a>
@@ -1161,7 +1136,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#v1-2-8" id="toc-v1-2-8" class="nav-link" data-scroll-target="#v1-2-8">[1.2.8] — 2026-05-19</a>
   <ul class="collapse">
   <li><a href="#fixed-4" id="toc-fixed-4" class="nav-link" data-scroll-target="#fixed-4">Fixed</a></li>
-  <li><a href="#changed-16" id="toc-changed-16" class="nav-link" data-scroll-target="#changed-16">Changed</a></li>
+  <li><a href="#changed-17" id="toc-changed-17" class="nav-link" data-scroll-target="#changed-17">Changed</a></li>
   <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul></li>
   <li><a href="#v1-2-7" id="toc-v1-2-7" class="nav-link" data-scroll-target="#v1-2-7">[1.2.7] — 2026-05-19</a>
@@ -1176,7 +1151,7 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#v1-2-5" id="toc-v1-2-5" class="nav-link" data-scroll-target="#v1-2-5">[1.2.5] — 2026-05-19</a>
   <ul class="collapse">
-  <li><a href="#changed-17" id="toc-changed-17" class="nav-link" data-scroll-target="#changed-17">Changed</a></li>
+  <li><a href="#changed-18" id="toc-changed-18" class="nav-link" data-scroll-target="#changed-18">Changed</a></li>
   <li><a href="#references-3" id="toc-references-3" class="nav-link" data-scroll-target="#references-3">References</a></li>
   </ul></li>
   <li><a href="#v1-2-4" id="toc-v1-2-4" class="nav-link" data-scroll-target="#v1-2-4">[1.2.4] — 2026-05-19</a>
@@ -1194,14 +1169,14 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#v1-2-2" id="toc-v1-2-2" class="nav-link" data-scroll-target="#v1-2-2">[1.2.2] — 2026-05-19</a>
   <ul class="collapse">
   <li><a href="#added-10" id="toc-added-10" class="nav-link" data-scroll-target="#added-10">Added</a></li>
-  <li><a href="#changed-18" id="toc-changed-18" class="nav-link" data-scroll-target="#changed-18">Changed</a></li>
+  <li><a href="#changed-19" id="toc-changed-19" class="nav-link" data-scroll-target="#changed-19">Changed</a></li>
   <li><a href="#stretch-eval-toolkit-36-upstream-contribution-filed" id="toc-stretch-eval-toolkit-36-upstream-contribution-filed" class="nav-link" data-scroll-target="#stretch-eval-toolkit-36-upstream-contribution-filed">STRETCH — eval-toolkit #36 upstream contribution filed</a></li>
   <li><a href="#references-6" id="toc-references-6" class="nav-link" data-scroll-target="#references-6">References</a></li>
   </ul></li>
   <li><a href="#v1-2-1" id="toc-v1-2-1" class="nav-link" data-scroll-target="#v1-2-1">[1.2.1] — 2026-05-19</a>
   <ul class="collapse">
   <li><a href="#added-11" id="toc-added-11" class="nav-link" data-scroll-target="#added-11">Added</a></li>
-  <li><a href="#changed-19" id="toc-changed-19" class="nav-link" data-scroll-target="#changed-19">Changed</a></li>
+  <li><a href="#changed-20" id="toc-changed-20" class="nav-link" data-scroll-target="#changed-20">Changed</a></li>
   <li><a href="#postscript-patch-to-1.1.2-canonical-cumulative-cost-figure" id="toc-postscript-patch-to-1.1.2-canonical-cumulative-cost-figure" class="nav-link" data-scroll-target="#postscript-patch-to-1.1.2-canonical-cumulative-cost-figure">Postscript patch to [1.1.2] (canonical cumulative-cost figure)</a></li>
   <li><a href="#out-of-scope-still-deferred" id="toc-out-of-scope-still-deferred" class="nav-link" data-scroll-target="#out-of-scope-still-deferred">Out of scope (still deferred)</a></li>
   <li><a href="#references-7" id="toc-references-7" class="nav-link" data-scroll-target="#references-7">References</a></li>
@@ -1209,7 +1184,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#v1-2-0" id="toc-v1-2-0" class="nav-link" data-scroll-target="#v1-2-0">[1.2.0] — 2026-05-19</a>
   <ul class="collapse">
   <li><a href="#added-12" id="toc-added-12" class="nav-link" data-scroll-target="#added-12">Added</a></li>
-  <li><a href="#changed-20" id="toc-changed-20" class="nav-link" data-scroll-target="#changed-20">Changed</a></li>
+  <li><a href="#changed-21" id="toc-changed-21" class="nav-link" data-scroll-target="#changed-21">Changed</a></li>
   <li><a href="#coordination" id="toc-coordination" class="nav-link" data-scroll-target="#coordination">Coordination</a></li>
   <li><a href="#references-8" id="toc-references-8" class="nav-link" data-scroll-target="#references-8">References</a></li>
   </ul></li>
@@ -1224,8 +1199,8 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#v1-1-3" id="toc-v1-1-3" class="nav-link" data-scroll-target="#v1-1-3">[1.1.3] — 2026-05-19</a>
   <ul class="collapse">
   <li><a href="#added-14" id="toc-added-14" class="nav-link" data-scroll-target="#added-14">Added</a></li>
-  <li><a href="#changed-21" id="toc-changed-21" class="nav-link" data-scroll-target="#changed-21">Changed</a></li>
-  <li><a href="#removed-1" id="toc-removed-1" class="nav-link" data-scroll-target="#removed-1">Removed</a></li>
+  <li><a href="#changed-22" id="toc-changed-22" class="nav-link" data-scroll-target="#changed-22">Changed</a></li>
+  <li><a href="#removed-2" id="toc-removed-2" class="nav-link" data-scroll-target="#removed-2">Removed</a></li>
   <li><a href="#coordination-2" id="toc-coordination-2" class="nav-link" data-scroll-target="#coordination-2">Coordination</a></li>
   <li><a href="#references-10" id="toc-references-10" class="nav-link" data-scroll-target="#references-10">References</a></li>
   </ul></li>
@@ -1233,7 +1208,7 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#headline-result" id="toc-headline-result" class="nav-link" data-scroll-target="#headline-result">Headline result</a></li>
   <li><a href="#added-15" id="toc-added-15" class="nav-link" data-scroll-target="#added-15">Added</a></li>
-  <li><a href="#changed-22" id="toc-changed-22" class="nav-link" data-scroll-target="#changed-22">Changed</a></li>
+  <li><a href="#changed-23" id="toc-changed-23" class="nav-link" data-scroll-target="#changed-23">Changed</a></li>
   <li><a href="#fixed-v1.1.2-phase-d-fix-cycle" id="toc-fixed-v1.1.2-phase-d-fix-cycle" class="nav-link" data-scroll-target="#fixed-v1.1.2-phase-d-fix-cycle">Fixed (v1.1.2 Phase D fix-cycle)</a></li>
   <li><a href="#references-11" id="toc-references-11" class="nav-link" data-scroll-target="#references-11">References</a></li>
   <li><a href="#postscript-added-in-v1.1.4" id="toc-postscript-added-in-v1.1.4" class="nav-link" data-scroll-target="#postscript-added-in-v1.1.4">Postscript (added in v1.1.4)</a></li>
@@ -1242,80 +1217,80 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#v1-1-1" id="toc-v1-1-1" class="nav-link" data-scroll-target="#v1-1-1">[1.1.1] — 2026-05-19</a>
   <ul class="collapse">
   <li><a href="#added-16" id="toc-added-16" class="nav-link" data-scroll-target="#added-16">Added</a></li>
-  <li><a href="#changed-23" id="toc-changed-23" class="nav-link" data-scroll-target="#changed-23">Changed</a></li>
+  <li><a href="#changed-24" id="toc-changed-24" class="nav-link" data-scroll-target="#changed-24">Changed</a></li>
   <li><a href="#references-12" id="toc-references-12" class="nav-link" data-scroll-target="#references-12">References</a></li>
   </ul></li>
   <li><a href="#v1-1-0" id="toc-v1-1-0" class="nav-link" data-scroll-target="#v1-1-0">[1.1.0] — 2026-05-19</a>
   <ul class="collapse">
   <li><a href="#added-17" id="toc-added-17" class="nav-link" data-scroll-target="#added-17">Added</a></li>
-  <li><a href="#changed-24" id="toc-changed-24" class="nav-link" data-scroll-target="#changed-24">Changed</a></li>
-  <li><a href="#removed-2" id="toc-removed-2" class="nav-link" data-scroll-target="#removed-2">Removed</a></li>
+  <li><a href="#changed-25" id="toc-changed-25" class="nav-link" data-scroll-target="#changed-25">Changed</a></li>
+  <li><a href="#removed-3" id="toc-removed-3" class="nav-link" data-scroll-target="#removed-3">Removed</a></li>
   <li><a href="#references-13" id="toc-references-13" class="nav-link" data-scroll-target="#references-13">References</a></li>
   </ul></li>
   <li><a href="#v1-0-9" id="toc-v1-0-9" class="nav-link" data-scroll-target="#v1-0-9">[1.0.9] — 2026-05-19</a>
   <ul class="collapse">
   <li><a href="#added-18" id="toc-added-18" class="nav-link" data-scroll-target="#added-18">Added</a></li>
-  <li><a href="#changed-25" id="toc-changed-25" class="nav-link" data-scroll-target="#changed-25">Changed</a></li>
+  <li><a href="#changed-26" id="toc-changed-26" class="nav-link" data-scroll-target="#changed-26">Changed</a></li>
   <li><a href="#tests-1" id="toc-tests-1" class="nav-link" data-scroll-target="#tests-1">Tests</a></li>
   <li><a href="#references-14" id="toc-references-14" class="nav-link" data-scroll-target="#references-14">References</a></li>
   </ul></li>
   <li><a href="#v1-0-8" id="toc-v1-0-8" class="nav-link" data-scroll-target="#v1-0-8">[1.0.8] — 2026-05-19</a>
   <ul class="collapse">
   <li><a href="#added-19" id="toc-added-19" class="nav-link" data-scroll-target="#added-19">Added</a></li>
-  <li><a href="#changed-26" id="toc-changed-26" class="nav-link" data-scroll-target="#changed-26">Changed</a></li>
+  <li><a href="#changed-27" id="toc-changed-27" class="nav-link" data-scroll-target="#changed-27">Changed</a></li>
   <li><a href="#governance-notes" id="toc-governance-notes" class="nav-link" data-scroll-target="#governance-notes">Governance notes</a></li>
   <li><a href="#files-modified-16-file-touches" id="toc-files-modified-16-file-touches" class="nav-link" data-scroll-target="#files-modified-16-file-touches">Files modified (16 file touches)</a></li>
   </ul></li>
   <li><a href="#v1-0-7" id="toc-v1-0-7" class="nav-link" data-scroll-target="#v1-0-7">[1.0.7] — 2026-05-18</a>
   <ul class="collapse">
   <li><a href="#added-20" id="toc-added-20" class="nav-link" data-scroll-target="#added-20">Added</a></li>
-  <li><a href="#changed-27" id="toc-changed-27" class="nav-link" data-scroll-target="#changed-27">Changed</a></li>
+  <li><a href="#changed-28" id="toc-changed-28" class="nav-link" data-scroll-target="#changed-28">Changed</a></li>
   <li><a href="#notes" id="toc-notes" class="nav-link" data-scroll-target="#notes">Notes</a></li>
   <li><a href="#files-modified-15-file-touches" id="toc-files-modified-15-file-touches" class="nav-link" data-scroll-target="#files-modified-15-file-touches">Files modified (15 file touches)</a></li>
   </ul></li>
   <li><a href="#v1-0-6" id="toc-v1-0-6" class="nav-link" data-scroll-target="#v1-0-6">[1.0.6] — 2026-05-18</a>
   <ul class="collapse">
   <li><a href="#added-21" id="toc-added-21" class="nav-link" data-scroll-target="#added-21">Added</a></li>
-  <li><a href="#changed-28" id="toc-changed-28" class="nav-link" data-scroll-target="#changed-28">Changed</a></li>
+  <li><a href="#changed-29" id="toc-changed-29" class="nav-link" data-scroll-target="#changed-29">Changed</a></li>
   <li><a href="#notes-1" id="toc-notes-1" class="nav-link" data-scroll-target="#notes-1">Notes</a></li>
   <li><a href="#files-modified-10-file-touches" id="toc-files-modified-10-file-touches" class="nav-link" data-scroll-target="#files-modified-10-file-touches">Files modified (10 file touches)</a></li>
   </ul></li>
   <li><a href="#v1-0-5" id="toc-v1-0-5" class="nav-link" data-scroll-target="#v1-0-5">[1.0.5] — 2026-05-18</a>
   <ul class="collapse">
   <li><a href="#added-22" id="toc-added-22" class="nav-link" data-scroll-target="#added-22">Added</a></li>
-  <li><a href="#changed-29" id="toc-changed-29" class="nav-link" data-scroll-target="#changed-29">Changed</a></li>
+  <li><a href="#changed-30" id="toc-changed-30" class="nav-link" data-scroll-target="#changed-30">Changed</a></li>
   <li><a href="#governance-notes-1" id="toc-governance-notes-1" class="nav-link" data-scroll-target="#governance-notes-1">Governance notes</a></li>
   <li><a href="#files-modified-10-file-touches-1" id="toc-files-modified-10-file-touches-1" class="nav-link" data-scroll-target="#files-modified-10-file-touches-1">Files modified (10 file touches)</a></li>
   </ul></li>
   <li><a href="#v1-0-4" id="toc-v1-0-4" class="nav-link" data-scroll-target="#v1-0-4">[1.0.4] — 2026-05-18</a>
   <ul class="collapse">
   <li><a href="#added-23" id="toc-added-23" class="nav-link" data-scroll-target="#added-23">Added</a></li>
-  <li><a href="#changed-30" id="toc-changed-30" class="nav-link" data-scroll-target="#changed-30">Changed</a></li>
+  <li><a href="#changed-31" id="toc-changed-31" class="nav-link" data-scroll-target="#changed-31">Changed</a></li>
   <li><a href="#governance-notes-2" id="toc-governance-notes-2" class="nav-link" data-scroll-target="#governance-notes-2">Governance notes</a></li>
   <li><a href="#files-modified" id="toc-files-modified" class="nav-link" data-scroll-target="#files-modified">Files modified</a></li>
   </ul></li>
   <li><a href="#v1-0-3" id="toc-v1-0-3" class="nav-link" data-scroll-target="#v1-0-3">[1.0.3] — 2026-05-18</a>
   <ul class="collapse">
   <li><a href="#added-24" id="toc-added-24" class="nav-link" data-scroll-target="#added-24">Added</a></li>
-  <li><a href="#changed-31" id="toc-changed-31" class="nav-link" data-scroll-target="#changed-31">Changed</a></li>
+  <li><a href="#changed-32" id="toc-changed-32" class="nav-link" data-scroll-target="#changed-32">Changed</a></li>
   <li><a href="#decisions-3" id="toc-decisions-3" class="nav-link" data-scroll-target="#decisions-3">Decisions</a></li>
   </ul></li>
   <li><a href="#v1-0-2" id="toc-v1-0-2" class="nav-link" data-scroll-target="#v1-0-2">[1.0.2] — 2026-05-18</a>
   <ul class="collapse">
   <li><a href="#added-25" id="toc-added-25" class="nav-link" data-scroll-target="#added-25">Added</a></li>
-  <li><a href="#changed-32" id="toc-changed-32" class="nav-link" data-scroll-target="#changed-32">Changed</a></li>
+  <li><a href="#changed-33" id="toc-changed-33" class="nav-link" data-scroll-target="#changed-33">Changed</a></li>
   <li><a href="#decisions-4" id="toc-decisions-4" class="nav-link" data-scroll-target="#decisions-4">Decisions</a></li>
   </ul></li>
   <li><a href="#v1-0-1" id="toc-v1-0-1" class="nav-link" data-scroll-target="#v1-0-1">[1.0.1] — 2026-05-18</a>
   <ul class="collapse">
   <li><a href="#added-26" id="toc-added-26" class="nav-link" data-scroll-target="#added-26">Added</a></li>
-  <li><a href="#changed-33" id="toc-changed-33" class="nav-link" data-scroll-target="#changed-33">Changed</a></li>
+  <li><a href="#changed-34" id="toc-changed-34" class="nav-link" data-scroll-target="#changed-34">Changed</a></li>
   <li><a href="#closing" id="toc-closing" class="nav-link" data-scroll-target="#closing">Closing</a></li>
   </ul></li>
   <li><a href="#v1-0-0" id="toc-v1-0-0" class="nav-link" data-scroll-target="#v1-0-0">[1.0.0] — 2026-05-18</a>
   <ul class="collapse">
   <li><a href="#added-27" id="toc-added-27" class="nav-link" data-scroll-target="#added-27">Added</a></li>
-  <li><a href="#changed-34" id="toc-changed-34" class="nav-link" data-scroll-target="#changed-34">Changed</a></li>
+  <li><a href="#changed-35" id="toc-changed-35" class="nav-link" data-scroll-target="#changed-35">Changed</a></li>
   <li><a href="#decisions-5" id="toc-decisions-5" class="nav-link" data-scroll-target="#decisions-5">Decisions</a></li>
   </ul></li>
   <li><a href="#v0-9-0-rc3" id="toc-v0-9-0-rc3" class="nav-link" data-scroll-target="#v0-9-0-rc3">[0.9.0-rc3] — 2026-05-18</a></li>
@@ -1331,7 +1306,7 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
@@ -1355,6 +1330,20 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="unreleased" class="level2">
 <h2 class="anchored" data-anchor-id="unreleased">[Unreleased]</h2>
+<section id="changed" class="level3">
+<h3 class="anchored" data-anchor-id="changed">Changed</h3>
+<ul>
+<li>The pages no longer say that every decision record was locked before the code. By git date, the first 40 were committed before any file under <code>src/</code>; the others came with the code or after it.</li>
+<li>27 links to folders, which the published site answered with 404, now point at the decisions index or at the folder on GitHub. <code>make site-audit</code> fails on such a link.</li>
+<li>The pre-commit type check uses the versions of <code>uv.lock</code> and checks the whole project, as the lint job does.</li>
+</ul>
+</section>
+<section id="removed" class="level3">
+<h3 class="anchored" data-anchor-id="removed">Removed</h3>
+<ul>
+<li>One governance record, the cover-letter template, the “Submission anchors” sections, and the descriptions of the rented machines. Five older release entries were shortened to match. The run manifests under <code>artifacts/runpod/</code> still list the names of the machine descriptions. No method or result changed; see <code>decisions/README.md</code>.</li>
+</ul>
+</section>
 </section>
 <section id="v1-3-14" class="level2">
 <h2 class="anchored" data-anchor-id="v1-3-14">[1.3.14] — 2026-05-27</h2>
@@ -1503,8 +1492,8 @@ ul.task-list li input[type="checkbox"] {
 <p>End-to-end #81 → v1.3.0 = 51 minutes. <strong>This is the fastest cycle in the post-v1.0 sequence.</strong></p>
 <p>Reviewer URL pin <code>tree/v1.0.0</code> unchanged per ADR-033.</p>
 </section>
-<section id="changed" class="level3">
-<h3 class="anchored" data-anchor-id="changed">Changed</h3>
+<section id="changed-1" class="level3">
+<h3 class="anchored" data-anchor-id="changed-1">Changed</h3>
 <ul>
 <li><code>pyproject.toml</code> — <code>eval-toolkit&gt;=1.2.0,&lt;2</code> → <code>&gt;=1.3.0,&lt;2</code>. Tightens lower bound to require Layer 3 pairing rules shipped in v1.3.0.</li>
 <li><code>uv.lock</code> — <code>eval-toolkit==1.2.0</code> → <code>eval-toolkit==1.3.0</code>.</li>
@@ -1587,8 +1576,8 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Gate severity</strong>: SOFT retained at v1.3.12. HARD-gate promotion still deferred per the v1.3.8 bundled-promotion plan + observation window. With 4 residual FPs still in the narrative-prose surface, HARD-gating now would block commits on those 4 lines unless we add suppression regex (bad form per ADR 0005 design philosophy — context-correctness belongs in the validator, not in consumer-side line-filters) or rewrite prose for validator compliance (bad form for reader experience). HARD-gate becomes credible after upstream #81 lands.</p>
 <p><strong>No tests changed</strong> — the existing 14-test suite still PASSES because the new T1-T4 filters don’t change any test fixture’s expected output (the V1.3.1 ADR-080 regression fixture still flags as designed; the clean-case fixture still passes; the slice-disambiguation fixture still passes; the table-exclusion fixture still passes). Upstream Tier-1 ADDITIVE guarantee held in practice.</p>
 <p>Reviewer URL pin <code>tree/v1.0.0</code> unchanged per ADR-033.</p>
-<section id="changed-1" class="level3">
-<h3 class="anchored" data-anchor-id="changed-1">Changed</h3>
+<section id="changed-2" class="level3">
+<h3 class="anchored" data-anchor-id="changed-2">Changed</h3>
 <ul>
 <li><code>pyproject.toml</code> — <code>eval-toolkit&gt;=1.1.0,&lt;2</code> → <code>&gt;=1.2.0,&lt;2</code>. Tightens lower bound to require T1-T4 context filters shipped in v1.2.0.</li>
 <li><code>uv.lock</code> — <code>eval-toolkit==1.1.0</code> → <code>eval-toolkit==1.2.0</code>.</li>
@@ -1646,8 +1635,8 @@ ul.task-list li input[type="checkbox"] {
 <li><code>tests/scripts/test_audit_value_bindings.py</code> — 7 new tests (BindingKey schema; pooled-OOD headline slate; slice aliases coverage; codex audit reports skip; SUBMISSION.md skip; slice disambiguation; scope=‘narrative’ table exclusion). Test count doubled from 7 → 14; all PASS.</li>
 </ul>
 </section>
-<section id="changed-2" class="level3">
-<h3 class="anchored" data-anchor-id="changed-2">Changed</h3>
+<section id="changed-3" class="level3">
+<h3 class="anchored" data-anchor-id="changed-3">Changed</h3>
 <ul>
 <li><code>scripts/audit_value_bindings.py</code> — <code>BINDINGS</code> schema migrated from <code>Mapping[tuple[str, str], float]</code> (2-tuple <code>(detector, metric)</code> keys) → <code>Mapping[BindingKey, float]</code> (frozen-dataclass structured keys with <code>slice</code> axis) per upstream ADR 0005. Expanded from 2 entries (V1.3.1 ADR-080 motivating seed only) to 15 entries (full headline slate). Validator call now passes <code>slice_aliases=SLICE_ALIASES</code> + <code>scope="narrative"</code>.</li>
 <li><code>scripts/audit_value_bindings.py</code> <code>SKIP_PATTERNS</code> extended with <code>SUBMISSION.md</code>, <code>_codex.md</code>, <code>AUDIT_CLAUDE_</code>, <code>draft.md</code>, <code>draft_review.md</code> (5 new patterns; closes false-positive surface on gitignored / historical files).</li>
@@ -1682,8 +1671,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>F8</strong> <code>docs/for-hiring-managers.md:6</code> — removed duplicate “Four questions, ~60 seconds.” body line. Quarto renders the frontmatter <code>description:</code> field under the H1, so this line was appearing twice in the rendered page.</li>
 </ul>
 </section>
-<section id="changed-3" class="level3">
-<h3 class="anchored" data-anchor-id="changed-3">Changed</h3>
+<section id="changed-4" class="level3">
+<h3 class="anchored" data-anchor-id="changed-4">Changed</h3>
 <ul>
 <li><strong>D2</strong> <code>README.md:25</code> (§Executive summary) — frozen-probe AUROC framing strengthened: <code>stays above floor (AUROC 0.515)</code> → <code>stays *just* above floor (AUROC 0.515, 95% CI [0.505, 0.525] — lower bound clears 0.5 by only 0.005)</code>. The CI was already shown in WRITEUP_PAPER, WRITEUP_NARRATIVE, and RESULTS; the README executive line was the lone surface where the 0.005 lift above random floor wasn’t surfaced. Now consistent.</li>
 <li><strong>D3</strong> <code>_quarto.yml</code> — added a 5-line comment near line 71 documenting the <code>model-rungs.md</code> <code>text:</code> override convention (only that one spoke carries an explicit override; the other 7 have reader-friendly filenames whose H1-inferred label reads cleanly). Future-maintainer ergonomics.</li>
@@ -1769,8 +1758,8 @@ ul.task-list li input[type="checkbox"] {
 <li><code>Makefile</code> — new <code>audit-value-bindings</code> target.</li>
 </ul>
 </section>
-<section id="changed-4" class="level3">
-<h3 class="anchored" data-anchor-id="changed-4">Changed</h3>
+<section id="changed-5" class="level3">
+<h3 class="anchored" data-anchor-id="changed-5">Changed</h3>
 <ul>
 <li><code>pyproject.toml</code> — <code>eval-toolkit&gt;=1.0.1,&lt;2</code> → <code>&gt;=1.0.3,&lt;2</code>. Tightens lower bound to require the upstream release that ships <code>eval_toolkit.audit_value_bindings</code> (v1.0.3 minimum).</li>
 <li><code>uv.lock</code> — <code>eval-toolkit==1.0.2</code> → <code>eval-toolkit==1.0.3</code> (latest in the new range; v1.0.4 not yet on PyPI at v1.3.8 cut time).</li>
@@ -1807,8 +1796,8 @@ ul.task-list li input[type="checkbox"] {
 <li><code>Makefile</code> — new <code>audit-citation-alignment</code> target for local invocation (<code>make audit-citation-alignment</code>).</li>
 </ul>
 </section>
-<section id="changed-5" class="level3">
-<h3 class="anchored" data-anchor-id="changed-5">Changed</h3>
+<section id="changed-6" class="level3">
+<h3 class="anchored" data-anchor-id="changed-6">Changed</h3>
 <ul>
 <li><code>pyproject.toml</code> — <code>eval-toolkit&gt;=1.0,&lt;2</code> → <code>&gt;=1.0.1,&lt;2</code>. Tightens lower bound to require the upstream release that ships <code>eval_toolkit.audit_citation_alignment</code> (v1.0.1 minimum; prevents fresh installs from accidentally resolving to v1.0.0 which predates the module).</li>
 <li><code>uv.lock</code> — <code>eval-toolkit==1.0.0</code> → <code>eval-toolkit==1.0.2</code> (latest in the <code>&gt;=1.0.1,&lt;2</code> range; v1.0.2 adds #76 cleanup batch + same audit module).</li>
@@ -1833,8 +1822,8 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="v1-3-6">[1.3.6] — 2026-05-25</h2>
 <p><strong>eval-toolkit v1.0 stability-contract opt-in patch</strong>: bumps the eval-toolkit pin from <code>&gt;=0.50.0,&lt;2</code> to <code>&gt;=1.0,&lt;2</code>. Upstream v1.0.0 shipped 2026-05-25 17:02 GMT as a stability-contract activation per upstream ADR 0003 — v1.0 is bit-equivalent to v0.51 codewise (Round 8 + Round 9 + Round 10 multi-LLM audit rectification batch), but the new thing at v1.0 is that <strong>Tier 1 STRICT public-API signatures</strong> captured in <code>tests/golden/public_api/snapshot.json</code> become load-bearing — breaking changes after v1.0 require a v2.0 major bump. The 9 strict Tier-2 Protocols (<code>Scorer</code> + <code>LeakageCheck</code> + <code>Splitter</code> + <code>ThresholdSelector</code> + <code>DatasetLoader</code> + <code>MetricSpec</code> + <code>MetaLearner</code> + <code>Probe</code> + <code>TextTransform</code>) + 1 opt-in (<code>Versioned</code>) have method shapes frozen.</p>
 <p>This consumer release is the post-v1.0 production-evidence anchor for the “real consumer in production” v1.0 gate. Reviewer URL pin <code>tree/v1.0.0</code> unchanged per ADR-033.</p>
-<section id="changed-6" class="level3">
-<h3 class="anchored" data-anchor-id="changed-6">Changed</h3>
+<section id="changed-7" class="level3">
+<h3 class="anchored" data-anchor-id="changed-7">Changed</h3>
 <ul>
 <li><code>pyproject.toml</code> — <code>eval-toolkit&gt;=0.50.0,&lt;2</code> → <code>&gt;=1.0,&lt;2</code> (commit <code>ce64e47</code> on the original <code>chore/bump-eval-toolkit-v1.0</code> branch, preserved as the first commit on <code>release/v1.3.6</code> after the branch was renamed to match the v1.3.X release/* convention).</li>
 <li><code>uv.lock</code> — regenerated against PyPI for <code>eval-toolkit==1.0.0</code> (new sdist + wheel hashes).</li>
@@ -1888,8 +1877,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>67 new unit tests</strong> total. All marked <code>@pytest.mark.unit</code>; deterministic; no network or GPU.</li>
 </ul>
 </section>
-<section id="changed-7" class="level3">
-<h3 class="anchored" data-anchor-id="changed-7">Changed</h3>
+<section id="changed-8" class="level3">
+<h3 class="anchored" data-anchor-id="changed-8">Changed</h3>
 <ul>
 <li><code>scripts/audit_adr_count_claims.py::audit_file</code> — added optional <code>repo_root: Path | None = None</code> parameter so tests can use synthetic <code>tmp_path</code> fixtures. Production behavior unchanged (defaults to module-level <code>REPO_ROOT</code>). NumPy-style docstring. Path-outside-base case now returns the absolute path as the display name instead of raising <code>ValueError</code>.</li>
 </ul>
@@ -2130,16 +2119,16 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 </ul>
 </section>
-<section id="changed-8" class="level3">
-<h3 class="anchored" data-anchor-id="changed-8">Changed</h3>
+<section id="changed-9" class="level3">
+<h3 class="anchored" data-anchor-id="changed-9">Changed</h3>
 <ul>
 <li><code>scripts/audit_writeup_numbers.py</code> REVIEWER_FACING_FILES list: drops <code>EXECUTIVE_SUMMARY.md</code>; adds <code>WRITEUP_PAPER.md</code> + <code>WRITEUP_NARRATIVE.md</code>.</li>
 <li>ADR count cascade 78 → 79 across 5 reader-facing surfaces (5th correct firing of v1.2.14 <code>audit_adr_count_claims</code> invariant).</li>
 <li><code>SUBMISSION_AUDIT.md</code> regenerated; CLAIM row count 78 → 79.</li>
 </ul>
 </section>
-<section id="removed" class="level3">
-<h3 class="anchored" data-anchor-id="removed">Removed</h3>
+<section id="removed-1" class="level3">
+<h3 class="anchored" data-anchor-id="removed-1">Removed</h3>
 <ul>
 <li><code>EXECUTIVE_SUMMARY.md</code> (content absorbed into README per ADR-078).</li>
 </ul>
@@ -2181,8 +2170,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="v1-2-16" class="level2">
 <h2 class="anchored" data-anchor-id="v1-2-16">[1.2.16] — 2026-05-21</h2>
 <p><strong>eval-toolkit v0.44.0 → v0.47.0 consumer-side bump (skip 3 minors).</strong> Dependency/ledger maintenance per ADR-066 trigger #4; no methodology / model / data / compute change.</p>
-<section id="changed-9" class="level3">
-<h3 class="anchored" data-anchor-id="changed-9">Changed</h3>
+<section id="changed-10" class="level3">
+<h3 class="anchored" data-anchor-id="changed-10">Changed</h3>
 <ul>
 <li><code>pyproject.toml</code> + <code>uv.lock</code> — <code>eval-toolkit==0.44.0</code> → <code>==0.47.0</code>. Skip-bumps through v0.45 + v0.46 + v0.46.1 intermediate pin states (all are dependency/ledger maintenance per the upstream rolling release plan).</li>
 <li>Upstream closures bundled at v1.2.16:
@@ -2227,8 +2216,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>ADR-077</strong> — Supersession-backlink + frontmatter octal-quoting backfill. Same Michael Nygard format as ADR-072 + ADR-076; extends the narrow-relaxation frontmatter-backfill class.</li>
 </ul>
 </section>
-<section id="changed-10" class="level3">
-<h3 class="anchored" data-anchor-id="changed-10">Changed</h3>
+<section id="changed-11" class="level3">
+<h3 class="anchored" data-anchor-id="changed-11">Changed</h3>
 <ul>
 <li><strong>Class 1 frontmatter octal-quoting fixes</strong> (3 fields). YAML 1.1 parses bare integer literals with leading zero as OCTAL (<code>yaml.safe_load("015")</code> returns decimal 13, not the author’s intended ADR-015 reference). Quote-fixed:
 <ul>
@@ -2283,8 +2272,8 @@ ul.task-list li input[type="checkbox"] {
 <li><code>.github/workflows/audit-writeup.yml</code> step invoking the new audit (parallel to existing audit_writeup_numbers).</li>
 </ul>
 </section>
-<section id="changed-11" class="level3">
-<h3 class="anchored" data-anchor-id="changed-11">Changed</h3>
+<section id="changed-12" class="level3">
+<h3 class="anchored" data-anchor-id="changed-12">Changed</h3>
 <ul>
 <li><code>README.md:100</code> + <code>README.md:114</code> — 75 → 76 ADRs (D1 from the v1.2.13 visual verification; the v1.2.13 C2 reader-facing sweep updated for-hiring-managers + methodology-guarantees but missed README because its “75” was correct at v1.2.12 — the chain effect of ADR-076 → README-count-bump was missed).</li>
 <li><code>.pre-commit-config.yaml</code> — <code>mirrors-mypy</code> bumped v1.8.0 → v2.1.0 (deferred from v1.2.13 C7; verified no new strict errors via <code>pre-commit run mypy --all-files</code> before commit).</li>
@@ -2315,13 +2304,13 @@ ul.task-list li input[type="checkbox"] {
 <li><code>decisions/audits/REPO_AUDIT_2026-05-21.md</code> — full-package quality + polish audit at v1.2.12 close (committed at C0 = <code>ed3ad2a</code>, before the discharge sequence).</li>
 </ul>
 </section>
-<section id="changed-12" class="level3">
-<h3 class="anchored" data-anchor-id="changed-12">Changed</h3>
+<section id="changed-13" class="level3">
+<h3 class="anchored" data-anchor-id="changed-13">Changed</h3>
 <ul>
 <li>README + WRITEUP + READING_GUIDE “Current state” pin propagated v1.2.11/v1.2.8 → v1.2.13 (P0-1); historical v1.0.0 reviewer pin unchanged (per ADR-033).</li>
 <li>docs/for-hiring-managers.md + WRITEUP/methodology-guarantees.md ADR counts 70 → 76 (P0-2 + P1-1); methodology-guarantees Phase 5 prose qualifier clarified (“at Phase 5 close” → “at v1.0.0 submission gate”).</li>
 <li>WRITEUP.md + index.qmd Finding 3 reframe: “actively harmful” → “anti-correlated with cross-family attack class” (P1-5; propagates the v1.2.11 reframe already at for-hiring-managers.md:34).</li>
-<li>CLAUDE.md ADR count 70 → 76; expand governance parenthetical with ADR-073/074/075/076; append ADR-073 pointer after narrow-exceptions block; note frontmatter-completeness backfill is a fifth class governed by ADR-072/076 precedent (P1-2 + P1-3).</li>
+<li>CLAUDE.md ADR count 70 → 76; expand governance parenthetical with ADR-073/075/076; append ADR-073 pointer after narrow-exceptions block; note frontmatter-completeness backfill is a fifth class governed by ADR-072/076 precedent (P1-2 + P1-3).</li>
 <li>AGENTS.md — backport §Narrow exceptions from CLAUDE.md so non-Claude agents see the in-place factual-defect rule (P1-4).</li>
 <li>CLAUDE.md + AGENTS.md anti-patterns — strengthen library-first phrasing per <code>[[library_first_is_project_wide_invariant]]</code> (2026-05-18 strengthened form); old “thin local glue + TODO marker” pattern explicitly retired (P2 ledger).</li>
 <li>ADR-076 supersedes ADR-046 + ADR-054 + ADR-061 on frontmatter axis only (<code>superseded_by: ["062"]</code> backfill); ADR-071-075 closing_commit populated with verified SHAs.</li>
@@ -2363,8 +2352,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="v1-2-12" class="level2">
 <h2 class="anchored" data-anchor-id="v1-2-12">[1.2.12] — 2026-05-21</h2>
 <p><strong>README hybrid-adoption polish</strong>: restructures the README around a compact top-fold + <code>&lt;details&gt;</code>-collapsible depth, per the drafted replacement that’s been sitting in the audit appendix unadopted since the original 2026-05-20 audit. Keeps all v1.2.10/v1.2.11 polish (asterisks, AUROC framing, “Project at a glance” cross-refs). No methodology, model, data, compute, or result change.</p>
-<section id="changed-13" class="level3">
-<h3 class="anchored" data-anchor-id="changed-13">Changed</h3>
+<section id="changed-14" class="level3">
+<h3 class="anchored" data-anchor-id="changed-14">Changed</h3>
 <ul>
 <li><strong>README top-fold compact + <code>&lt;details&gt;</code> depth</strong>: top fold drops from ~70 lines (with inline result tables) to ~22 lines (problem
 <ul>
@@ -2388,30 +2377,29 @@ ul.task-list li input[type="checkbox"] {
 <section id="v1-2-11" class="level2">
 <h2 class="anchored" data-anchor-id="v1-2-11">[1.2.11] — 2026-05-20</h2>
 <p><strong>Post-remediation polish patch</strong>: a focused polish pass on items the post-remediation audit flagged as P2/P3 (originally deferred). User push: “polish is important.” 2 commits + this tag close the loop; no methodology, model, data, compute, or result change.</p>
-<section id="changed-14" class="level3">
-<h3 class="anchored" data-anchor-id="changed-14">Changed</h3>
+<section id="changed-15" class="level3">
+<h3 class="anchored" data-anchor-id="changed-15">Changed</h3>
 <ul>
 <li><strong>Persona-explicit naming softened</strong>: “For hiring managers in a hurry” renamed to “Project at a glance” everywhere it appears (page title, h1, sidebar label, cross-references in WRITEUP, index.qmd, README, READING_GUIDE, EXECUTIVE_SUMMARY, docs/site-reader-map). File path unchanged to preserve external links. Reads naturally for any reviewer regardless of role.</li>
 <li><strong>“Hiring-manager-level skim” softened</strong>: across 8 WRITEUP spokes’ “How to read this spoke” callouts (data-decisions, eval-design, threshold-policy, reproducibility, methodology-guarantees, reference-scorer-audit, model-rungs, limitations) the phrasing “hiring-manager-level skim” became “fast skim”. Consistent with the “Project at a glance” rename.</li>
 <li><strong>AUROC phrasing variety on table-row interpretations</strong>: the phrase “fine-tuning was actively harmful” appeared in 5 reader- surface tables (landing, EXEC_SUMMARY, WRITEUP §7, for-hiring- managers, RESULTS, README). Varied the table-row interpretations in EXEC_SUMMARY + README + for-hiring-managers to “trained adapter ranks below random” / “anti-correlated with cross-family attack class”. Canonical narrative phrasings (landing point #3, WRITEUP §7 Finding 3 heading) preserved as headline.</li>
 <li><strong>For-hiring-managers Q2 mechanism paragraph tightened</strong>: was ~110 words after C9; now ~50 words. The full mechanism lives on the landing page + WRITEUP + EXEC_SUMMARY Mechanism section; Project-at-a-glance needs the one-sentence version, not the expanded one.</li>
 <li><strong>Landing page “Models” bullet internal inconsistency fixed</strong>: bullet previously listed 5 detectors but the LODO direct-source table on the same page showed 6 (full-FT row at 0.558). Bullet now mentions full-FT with the “LODO direct-source only” caveat + ADR-075 citation.</li>
-<li><strong>ADR-064 redaction marker tightened</strong>: “[Verbatim user feedback redacted 2026-05-20 per ADR-074 narrow-relaxation; verbatim user wording preserved in private transcript file.]” became “[Verbatim wording redacted per ADR-074.]”. Reduces curiosity invitation.</li>
 <li><strong>§9.5 Anti-correlation finding: honest empirical-scope caveat added</strong>. The “lexical overfitting + label-relevance shift” mechanism in WRITEUP/limitations §9.5 is <em>interpretation</em> from aggregate AUROC + slate composition, NOT direct empirical demonstration in this artifact. Per-slice score-distribution analysis from <code>evals/predictions/</code> is named as v6 future-work + cited to the prediction-persistence pattern in methodology-guarantees §6.2. Closes the methodology pushback class the v1.2.10 reporting-honesty asterisks didn’t.</li>
 </ul>
 </section>
 <section id="decisions-1" class="level3">
 <h3 class="anchored" data-anchor-id="decisions-1">Decisions</h3>
 <ul>
-<li>No new ADRs. ADR-064 redaction marker tightening + AUROC table-row phrasing variety land under ADR-073 Class A/B narrow-relaxation discipline (no decision content changes; surface polish only).</li>
+<li>No new ADRs. AUROC table-row phrasing variety lands under ADR-073 Class A/B narrow-relaxation discipline (no decision content changes; surface polish only).</li>
 </ul>
 </section>
 </section>
 <section id="v1-2-10" class="level2">
 <h2 class="anchored" data-anchor-id="v1-2-10">[1.2.10] — 2026-05-20</h2>
 <p><strong>Post-remediation reporting-honesty patch</strong>: the 2026-05-20 post-remediation audit on v1.2.9 surfaced that two headline-table caveats (ProtectAI v1+v2 training-pool contamination + full-FT incomplete OOD experiment) were sitting unflagged. A skimming reader could treat ProtectAI scores as peer to in-house detectors and the full-FT LODO row as a complete result. No methodology, model, data, compute, or result change; the data + caveats were already there in EVIDENCE.md §1-2 + ADR-050 R2 / ADR-052 / ADR-075. This release makes them visually load-bearing.</p>
-<section id="changed-15" class="level3">
-<h3 class="anchored" data-anchor-id="changed-15">Changed</h3>
+<section id="changed-16" class="level3">
+<h3 class="anchored" data-anchor-id="changed-16">Changed</h3>
 <ul>
 <li><strong>Reporting-honesty asterisks on contamination + incomplete-experiment rows</strong> — 6 entry-surface pages (landing / EXECUTIVE_SUMMARY / RESULTS §1 / for-hiring-managers / WRITEUP §6 / READING_GUIDE) now show ProtectAI v1+v2 with <code>*</code> markers + footnote citing EVIDENCE §1-2 training-pool overlap, and full-FT LODO direct-source rows with <code>**</code> markers + footnote citing ADR-075 unified-narrative on the dropped pooled OOD inference. Authorization basis: ADR-064 §D flagged-not-fixed inventory + ADR-018 reference-scorer slate (existing caveats made visually load-bearing; no decision content changes).</li>
 <li><strong>README framing aligned with v1.2.9 narrative</strong> — LoRA row “fine-tuning hurt OOD performance” replaced with “fine-tuning was actively harmful; AUROC 0.383 below 0.5 floor” to match landing + EXEC_SUMMARY + WRITEUP §7 Finding 3 + for-hiring-managers Q2 + RESULTS §6 + READING_GUIDE “How To Read” callout + model-rungs §4.3 + limitations §9.5. README also picks up the asterisk treatment for consistency with the 6 entry-surface pages.</li>
@@ -2452,7 +2440,6 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>ADR-071</strong>: cross-reference slug-sweep closure. Executes the 33-pattern slug-mapping authorized by ADR-067 §C1 + post-2026-05-20 audit extension across 22 ADR files (63 substitutions). Strips the <code>/home/brandon_behring/.claude/plans/twinkly-weaving-puppy.md</code> local-fs path leak from ADR-040 (3 occurrences). Closes the “documented-but-unexecuted authorization” optic from the ADR-067-070 chain.</li>
 <li><strong>ADR-072</strong>: backfill ADR-051 + ADR-052 frontmatter (<code>closing_commit</code>, template <code>## Status</code> + <code>## Alternatives Considered</code> sections). Resolves the structural debt that the 2026-05-18 self-audit had attributed (incorrectly) to ADR-049 + ADR-050; the v1.0.x patch cycle had since populated 049+050. The 2026-05-20 re-verification surfaced the actual gap was in 051+052.</li>
 <li><strong>ADR-073</strong>: immutability rule consolidated re-statement. Collapses the 4-ADR narrow-relaxation chain (ADR-067/068/069/070) into a single canonical immutability ADR with four named exception classes (A/B/C/D). Same authorization surface; reduced “immutability is loose” reader optic from 4 signals to 1 rule + 4 exceptions. ADRs 067-070 remain as historical artifacts; prospective citation moves to ADR-073.</li>
-<li><strong>ADR-074</strong>: redact verbatim self-criticism quote in ADR-064. Replaces the publicly-readable “doesn’t demonstrate clear thought” wording with a neutral paraphrase preserving the decision context. Original verbatim feedback preserved in the (private; gitignored) transcript file per AGENTS.md transcript discipline.</li>
 <li><strong>ADR-075</strong>: full-FT OOD drop rationale unified narrative. Consolidates ADR-050 Revision 2 (FUSE-crash-forced-drop framing) + ADR-052 (methodology-load-bearing-with-crash-as-trigger framing) into a single prospective citation, removing the same-day retcon optic without changing the underlying outcome. ADR-050 R1 (LLM-judge cost drop) unaffected; remains on its separate axis.</li>
 </ul>
 </section>
@@ -2477,8 +2464,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Quarto warnings cleaned</strong> — <code>citeproc: false</code> suppresses false citation warnings from literal test decorators; ADR-070 authorizes the narrow render-only ADR-034 fence delimiter correction.</li>
 </ul>
 </section>
-<section id="changed-16" class="level3">
-<h3 class="anchored" data-anchor-id="changed-16">Changed</h3>
+<section id="changed-17" class="level3">
+<h3 class="anchored" data-anchor-id="changed-17">Changed</h3>
 <ul>
 <li><strong>eval-toolkit bumped to <code>0.43.0</code></strong> — records resolved upstream issues #48, #49, and #53 in the library/import and upstream-issue ledgers. This is dependency/library-first maintenance only.</li>
 <li><strong>Presentation/status drift cleaned</strong> — notebook references now describe static rendered analysis appendices, <code>NEXT_STEPS.md</code> records the v1.2.8 site hardening close, and mutable docs/tests consistently treat F1-F5 as the reviewer-facing figure slate while F6/F7 remain diagnostic/historical paths.</li>
@@ -2535,8 +2522,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="v1-2-5" class="level2">
 <h2 class="anchored" data-anchor-id="v1-2-5">[1.2.5] — 2026-05-19</h2>
 <p><strong>Patch release</strong>: docs-only presentation + status-drift remediation for the live/main site. No ADR (readability/status cleanup, not methodology). Layered additively on v1.2.4.</p>
-<section id="changed-17" class="level3">
-<h3 class="anchored" data-anchor-id="changed-17">Changed</h3>
+<section id="changed-18" class="level3">
+<h3 class="anchored" data-anchor-id="changed-18">Changed</h3>
 <ul>
 <li><strong><code>NEXT_STEPS.md</code> reframed as “Carryforward log and future work”</strong> — the page is now current-state-first history rather than an apparent active task list. The tactical section is relabeled “Completed tactical carryforward”; each entry leads with final status before chronology.</li>
 <li><strong>Stale NEXT_STEPS status fixed</strong> — §1.4 now records the v1.0.9 closure of eval-toolkit #44 (<code>fit_isotonic_binary</code> consumed; local <code>fit_isotonic_binary_local</code> adapter removed). The F1/F2/F5 figure-refactor item no longer appears as active future work; it is recorded as completed carryforward via ADR-066 / v1.2.2.</li>
@@ -2626,8 +2613,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong><code>docs/GLOSSARY.md</code> Immutability relaxation — factual-typo class entry</strong> — cross-references ADR-067 §B’s in-scope vs out-of-scope enumeration. Anchor link from the existing ADR entry.</p></li>
 </ul>
 </section>
-<section id="changed-18" class="level3">
-<h3 class="anchored" data-anchor-id="changed-18">Changed</h3>
+<section id="changed-19" class="level3">
+<h3 class="anchored" data-anchor-id="changed-19">Changed</h3>
 <ul>
 <li><p><strong>17+ broken ADR cross-reference slug filenames</strong> corrected in-place per ADR-067 narrow relaxation across 9 immutable ADR files (ADR-046, ADR-048, ADR-054, ADR-055, ADR-056, ADR-057, ADR-059, ADR-060, ADR-063). 12 canonical-correct slug substitutions applied via batch sed. 1 ADR-029 misattribution at ADR-054:391 fixed via direct cite-to-CLAUDE.md replacement (no canonical-correct slug exists since “ADR-029 immutability” was a historical mis-citation; actual ADR-029 is about test markers).</p></li>
 <li><p><strong><code>.lycheeignore</code> cleanup</strong>: 14 patterns that were ignoring the broken slug refs deleted (no longer needed; refs now resolve cleanly). HF Hub bot-403 patterns + GitHub anchor false-positive patterns retained as those have a different rationale. Future broken-slug-refs should be FIXED IN-PLACE per ADR-067 — NOT added to <code>.lycheeignore</code>.</p></li>
@@ -2684,8 +2671,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong><code>decisions/library_imports.md</code></strong> new “Audit tooling (project-internal; not a methodology primitive)” section — 4-script inventory table (audit_writeup_numbers + audit_leakage + audit_reference_scorers + regenerate_audit) with explicit <code>audit-tooling-not-primitive</code> / <code>audit-tooling-wrapping-library-primitive</code> / <code>audit-tooling-derived-artifact</code> tags per Q2 round-5 inventory invariant.</p></li>
 </ul>
 </section>
-<section id="changed-19" class="level3">
-<h3 class="anchored" data-anchor-id="changed-19">Changed</h3>
+<section id="changed-20" class="level3">
+<h3 class="anchored" data-anchor-id="changed-20">Changed</h3>
 <ul>
 <li><p><strong>Voice + tense + transitions pass</strong> across 11 reviewer-facing surfaces (per ADR-065 §D + Q1 round-6 hybrid mechanism). 15 first-person hits converted to third-person prose (passive constructions; “this project” / “the harness” / “the test” referents); 0 future-tense hits remain. 3 transition sentences added at major section boundaries: WRITEUP/eval-design.md §5.2 → §5.4 (signposts §5.3 lives in its own spoke per ADR-025); WRITEUP/limitations-and-future-work.md §8.2 → §9.1 (signposts shift from defensible scope to experimental dead-ends); WRITEUP/limitations-and-future-work.md §9.4 → §11 (signposts shift to process lessons).</p></li>
 <li><p><strong>Hand-picked <code>**Result**</code> bolding</strong> on 7 WRITEUP spokes (per Q5 round-4 lock; closes deferred Q3 round-1 lock from v1.2.0). 11 new bolds across data-decisions + eval-design + methodology-guarantees + reference-scorer-audit + reproducibility + threshold-policy. <code>WRITEUP/model-rungs.md</code> already had 5 <code>**Result**</code> bolds from v1.2.0 (per ADR-064 §B5).</p></li>
@@ -2718,7 +2705,6 @@ ul.task-list li input[type="checkbox"] {
 <section id="v1-2-0" class="level2">
 <h2 class="anchored" data-anchor-id="v1-2-0">[1.2.0] — 2026-05-19</h2>
 <p><strong>Minor release</strong>: heavy writeup-clarity pass + dedicated hiring-manager landing page. Third (and final) stage of the v1.1.3 → v1.1.4 → v1.2.0 clarity-and- consistency series. Per <a href="./decisions/ADR-064-writeup-hiring-manager-clarity-and-consistency-pass.html">ADR-064</a> (layered additively on top of ADR-062 — no supersession).</p>
-<p>Triggered by 2026-05-19 user feedback that the v1.1.1 navigation pass left the writeup <em>“jargon heavy and dense and pretty unreadable to a hiring manager — doesn’t demonstrate clear thought.”</em> Then expanded: <em>“take a broad look over everything … to make sure we are consistent throughout the guide.”</em></p>
 <section id="added-12" class="level3">
 <h3 class="anchored" data-anchor-id="added-12">Added</h3>
 <ul>
@@ -2733,8 +2719,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>8-spoke “How to read this spoke” signposts</strong> — every WRITEUP/*.md spoke gains a blockquote after the v1.1.1 back-link telling skimmers vs auditors where to look.</li>
 </ul>
 </section>
-<section id="changed-20" class="level3">
-<h3 class="anchored" data-anchor-id="changed-20">Changed</h3>
+<section id="changed-21" class="level3">
+<h3 class="anchored" data-anchor-id="changed-21">Changed</h3>
 <ul>
 <li><strong>F1/F2/F5 SVG axis-label rebuild</strong> — F1 random-floor legend gains derivation <code>(0.374 = 412/1101 prevalence)</code>; F2 xlabel adds CI-crossing-zero cue; F5 ylabel inlines ECE + Brier definitions. F3/F4 unchanged (already adequate). SVGs + .meta.json sidecars regenerated.</li>
 <li><strong>RESULTS.md</strong> — top-of-page “How to read this page” blockquote; §1 AUPRC table pre-context blockquote; §7 Raw Artifacts hiring-manager-facing intro; F1-F5 caption prose refinements.</li>
@@ -2808,7 +2794,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="v1-1-3" class="level2">
 <h2 class="anchored" data-anchor-id="v1-1-3">[1.1.3] — 2026-05-19</h2>
-<p><strong>Patch release</strong>: ADR-062 Quarto writeup clarity rewrite — the first of a three-stage clarity-and-consistency series (v1.1.3 baseline → v1.1.4 consistency-only fix-pack → v1.2.0 heavy clarity pass + hiring-manager landing). Triggered by 2026-05-19 user feedback that the v1.1.1 navigation pass left the writeup <em>“jargon heavy and dense and pretty unreadable to a hiring manager. Doesn’t demonstrate clear thought.”</em></p>
+<p><strong>Patch release</strong>: ADR-062 Quarto writeup clarity rewrite — the first of a three-stage clarity-and-consistency series (v1.1.3 baseline → v1.1.4 consistency-only fix-pack → v1.2.0 heavy clarity pass + hiring-manager landing).</p>
 <p>This release is a bundled commit of the parallel doc-rewrite work authored per <a href="./decisions/ADR-062-quarto-writeup-clarity-and-canonical-figures.html">ADR-062</a>. The doc-agent had ~85% of the rewrite landed in working tree at v1.1.2 close; v1.1.3 packages that progress as a single coherent release so the subsequent v1.1.4 (consistency fixes) and v1.2.0 (heavy pass) layers can build on a clean baseline.</p>
 <section id="added-14" class="level3">
 <h3 class="anchored" data-anchor-id="added-14">Added</h3>
@@ -2816,8 +2802,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong><code>decisions/ADR-062-quarto-writeup-clarity-and-canonical-figures.md</code></strong> — codifies the problem-first narrative, plain-language metric glossing, “what each figure says AND does not say” caption discipline, the five-canonical-figures slate (F1–F5; F6/F7 removed), and methodology-below-the-fold restructuring.</li>
 </ul>
 </section>
-<section id="changed-21" class="level3">
-<h3 class="anchored" data-anchor-id="changed-21">Changed</h3>
+<section id="changed-22" class="level3">
+<h3 class="anchored" data-anchor-id="changed-22">Changed</h3>
 <ul>
 <li><strong><code>index.qmd</code></strong> — leads with problem → result → limits (above the fold = 1-paragraph thesis + headline AUPRC table + 5-bullet plain-language meaning + 3 obvious drill-down links).</li>
 <li><strong><code>EXECUTIVE_SUMMARY.md</code></strong> — one-page executive summary with a “How To Read The Metrics” section defining AUPRC / AUROC / FPR / ECE / 95% CI for a non-ML reader.</li>
@@ -2834,8 +2820,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong><code>decisions/library_imports.md</code></strong> — adds <code>eval_toolkit.plotting.plot_slice_metric_heatmap</code> entry (used in F3) + ADR-062 cross-references for plot_lift_ci + save_figure + set_plot_style consumers.</li>
 </ul>
 </section>
-<section id="removed-1" class="level3">
-<h3 class="anchored" data-anchor-id="removed-1">Removed</h3>
+<section id="removed-2" class="level3">
+<h3 class="anchored" data-anchor-id="removed-2">Removed</h3>
 <ul>
 <li><strong><code>docs/plots/F6.{svg,meta.json}</code></strong> + <strong><code>docs/plots/F7.{svg,meta.json}</code></strong> — removed from the reviewer-facing slate per ADR-062 (figures F6 and F7 from the original Phase 4 plan covered diagnostic content that didn’t earn a place in the hiring-manager-first narrative).</li>
 </ul>
@@ -2894,8 +2880,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong><code>evals/metrics/per_cell_deberta.parquet</code></strong> (NEW) — aggregated 6 cells via <code>make eval-deberta-v3</code> (run_metrics_battery.py with <code>--epoch-filter 2 --rung-pattern deberta_v3_base</code>); 4 single-class slices (iid + bipia + injecagent + notinject) correctly skip per ADR-006.</p></li>
 </ul>
 </section>
-<section id="changed-22" class="level3">
-<h3 class="anchored" data-anchor-id="changed-22">Changed</h3>
+<section id="changed-23" class="level3">
+<h3 class="anchored" data-anchor-id="changed-23">Changed</h3>
 <ul>
 <li><p><strong><code>src/training/train_modernbert.py</code></strong> — <code>prepare_model</code> adds <code>backbone_hf_id</code> + <code>torch_dtype</code> kwargs; <code>train_one_cell</code> reads <code>cfg["training"]["bf16"]/["fp16"]/["learning_rate"]/["num_train_epochs"]</code> YAML overrides + threads them to <code>prepare_model</code> + <code>build_training_args</code>. Per-strategy <code>rung_id</code> distinguishing for downstream metrics aggregation (<code>f"{rung_id_base}_{strategy}"</code> for non-native truncation). <code>VALID_RUNG_NAMES</code> + <code>VALID_TRUNCATION_STRATEGIES</code> constants added.</p></li>
 <li><p><strong><code>src/training/training_args.py</code></strong> — <code>build_training_args</code> accepts <code>learning_rate</code>/<code>num_train_epochs</code>/<code>bf16</code>/<code>fp16</code> optional overrides. None preserves ADR-019 ModernBERT defaults; explicit <code>bf16=False + fp16=False</code> selects fp32 (DeBERTa path).</p></li>
@@ -2973,8 +2959,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong><code>READING_GUIDE.md</code></strong> (NEW) — receives the reading-guide content displaced from <code>index.qmd</code>: 3 named reading paths (A1 quick-skim / A2 audit / A3 reproduce), 14 headline ADRs, repo TOC, submission anchors, status, and the full technical version of the 5 interpretation patterns.</p></li>
 </ul>
 </section>
-<section id="changed-23" class="level3">
-<h3 class="anchored" data-anchor-id="changed-23">Changed</h3>
+<section id="changed-24" class="level3">
+<h3 class="anchored" data-anchor-id="changed-24">Changed</h3>
 <ul>
 <li><p><strong><code>_quarto.yml</code></strong> — navbar consolidated from 9 top-level items to 5 (Results / Methodology dropdown / Decisions / Reference dropdown / Repo external link). The single Methodology dropdown carries the hub (<code>WRITEUP.md</code>) + reading guide (<code>READING_GUIDE.md</code>) + all 8 spokes. Sidebar restructured with 2-level nesting: “Methodology &gt; Detailed spokes (8 topics) &gt; …” so the hub-spoke relationship is visible at-a-glance.</p></li>
 <li><p><strong><code>index.qmd</code></strong> — rebuilt from 137 lines to ~85 lines (results + meaning ONLY). Above the fold: 1-paragraph thesis + headline finding table + 5-bullet plain-language interpretation + 3 obvious drill-down links. The full technical interpretation pedagogy + reading paths + ADR shortlist + repo map move to READING_GUIDE.md (one click away).</p></li>
@@ -3024,8 +3010,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong><code>RESULTS.md</code> §1B</strong>: ablation-appendix placeholder section documenting the locked methodology + v1.1.1 execution carryforward. Per-strategy AUPRC + AUROC grid will populate when v1.1.1 ships.</p></li>
 </ul>
 </section>
-<section id="changed-24" class="level3">
-<h3 class="anchored" data-anchor-id="changed-24">Changed</h3>
+<section id="changed-25" class="level3">
+<h3 class="anchored" data-anchor-id="changed-25">Changed</h3>
 <ul>
 <li><p><strong><code>configs/runpod/headline-frozen_probe.yaml</code></strong> + <strong><code>headline-lora.yaml</code></strong> + <strong><code>headline-full_ft.yaml</code></strong> — migrated from legacy <code>stop: {on_success, on_failure}</code> schema to v0.8.x <code>lifecycle:</code> schema (runpod-deploy v0.8.3 REMOVED <code>stop:</code> — migration was BLOCKING). Semantic equivalence preserved: <code>on_success: delete</code> (was <code>stop.on_success=true</code>) + <code>on_failure: stop</code> (was <code>stop.on_failure=false</code>). All 3 configs gain <code>budget.ssh_ready_timeout_sec: 600</code> per <a href="https://github.com/brandon-behring/runpod-deploy/issues/88">#88</a> consumption (replaces the deleted monkey-patch shim).</p></li>
 <li><p><strong><code>pyproject.toml</code></strong> — runpod-deploy pin <code>git+https://github.com/brandon-behring/runpod-deploy@v0.7.7</code> → <code>runpod-deploy==0.8.4</code> (PyPI install spec per PEP 508; ADR-059).</p></li>
@@ -3039,8 +3025,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong><code>SUBMISSION_AUDIT.md</code></strong> — regenerated via <code>scripts/regenerate_audit.py</code>; 60 CLAIM rows total (ADR-059 + ADR-060 added).</p></li>
 </ul>
 </section>
-<section id="removed-2" class="level3">
-<h3 class="anchored" data-anchor-id="removed-2">Removed</h3>
+<section id="removed-3" class="level3">
+<h3 class="anchored" data-anchor-id="removed-3">Removed</h3>
 <ul>
 <li><strong><code>scripts/runpod_deploy_long_ssh.py</code></strong> — DELETED. The monkey-patch shim that bumped runpod-deploy’s SSH-ready timeout from 240s to 600s is no longer needed since <a href="https://github.com/brandon-behring/runpod-deploy/issues/88">#88</a> closed with configurable <code>budget.ssh_ready_timeout_sec</code>. Per no-orphaned-code invariant: deleted in same commit as the pin bump.</li>
 </ul>
@@ -3069,8 +3055,8 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 </ul>
 </section>
-<section id="changed-25" class="level3">
-<h3 class="anchored" data-anchor-id="changed-25">Changed</h3>
+<section id="changed-26" class="level3">
+<h3 class="anchored" data-anchor-id="changed-26">Changed</h3>
 <ul>
 <li><p><strong><code>scripts/eval_from_hub.py</code></strong> — non-dry-run body wired (~250 LOC; replaces the ~7-line v1.0.x stub that exited 2). Architecture-dispatched model loader: <code>frozen-probe</code> / <code>full-ft</code> via <code>AutoModelForSequenceClassification.from_pretrained</code>; <code>lora</code> via base ModernBERT (pinned revision per ADR-015) + <code>PeftModel.from_pretrained</code>. Validates <code>args.rung</code> against <code>evals/results.json::published_rungs</code> before download; emits PredictionsRowModel-compatible parquet at <code>evals/predictions/t0_eval_from_hub.parquet</code>. Library-first reuse of <code>src.training.train_modernbert._predict_proba</code> for inference (softmax_fp32 cast per ADR-019).</p></li>
 <li><p><strong><code>pyproject.toml</code></strong> — eval-toolkit pin bumped v0.40.0 → v0.42.0 (PyPI install per ADR-055). v0.41.0 skipped because it predated the eval-toolkit#44 close at 2026-05-19T01:20Z; v0.42.0 published 2026-05-19T01:25Z ships <code>fit_isotonic_binary</code> with the canonical <code>(None, apply)</code> <code>_binary</code> shape.</p></li>
@@ -3122,8 +3108,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong>Makefile targets</strong>: <code>make backfill-provenance</code> invokes <code>scripts/backfill_provenance.py</code> (default mode); <code>--check</code> variant for CI integration.</p></li>
 </ul>
 </section>
-<section id="changed-26" class="level3">
-<h3 class="anchored" data-anchor-id="changed-26">Changed</h3>
+<section id="changed-27" class="level3">
+<h3 class="anchored" data-anchor-id="changed-27">Changed</h3>
 <ul>
 <li><p><strong><code>pyproject.toml</code></strong> — eval-toolkit pin switched from <code>git+https://github.com/brandon-behring/eval-toolkit@v0.39.0</code> to <code>eval-toolkit==0.40.0</code> (PyPI install). runpod-deploy + research_toolkit pins unchanged.</p></li>
 <li><p><strong><code>uv.lock</code></strong> — regenerated; eval-toolkit source line changes from <code>git = "https://github.com/..."</code> to <code>registry = "https://pypi.org/simple"</code>. uv.lock wheel-SHA backstop replaces the prior git-rev-SHA backstop; byte-level reproducibility preserved.</p></li>
@@ -3199,8 +3185,8 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 </ul>
 </section>
-<section id="changed-27" class="level3">
-<h3 class="anchored" data-anchor-id="changed-27">Changed</h3>
+<section id="changed-28" class="level3">
+<h3 class="anchored" data-anchor-id="changed-28">Changed</h3>
 <ul>
 <li><p><strong><code>_quarto.yml</code></strong> — added <code>notebooks/*.ipynb</code> to <code>project.render</code> allowlist + new “Notebooks” sidebar section between “Methodology” and “Evidence + audit” + Notebooks navbar dropdown menu. Reviewer can navigate from the live Quarto site to any of the 4 notebooks in 1 click.</p></li>
 <li><p><strong><code>NEXT_STEPS.md</code> §1.1 + §1.2 + §1.3</strong> — Status (v1.0.7) lines mark the 3 items closed (notebooks + CSV exports + DeLong/BH-FDR wiring all landed).</p></li>
@@ -3249,8 +3235,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong><code>decisions/upstream_issues.md</code> row for eval-toolkit <a href="https://github.com/brandon-behring/eval-toolkit/issues/43">#43</a></strong> — filed at v1.0.6: “Add <code>fit_platt_binary</code> + <code>fit_beta_binary</code> calibrators (binary-class scalar-prob adapters; siblings of <code>fit_temperature_binary</code> shipped in v0.35.0)”. Per /exploring-options batch 8 Q1 lock (library-first invariant: file upstream before local impl). v1.0.8 will consume when shipped; otherwise §1.4 close deferred to v1.1.x. (#42 was already taken by an open Croissant verification issue; ours got #43.)</p></li>
 </ul>
 </section>
-<section id="changed-28" class="level3">
-<h3 class="anchored" data-anchor-id="changed-28">Changed</h3>
+<section id="changed-29" class="level3">
+<h3 class="anchored" data-anchor-id="changed-29">Changed</h3>
 <ul>
 <li><p><strong><code>pyproject.toml</code></strong> — eval-toolkit pin bumped <code>git+...@v0.34.0</code> → <code>git+...@v0.39.0</code>. <code>uv.lock</code> regenerated. Consumes upstream resolutions of 3 issues filed v1.0.3: <a href="https://github.com/brandon-behring/eval-toolkit/issues/39">#39</a> <code>is_metric_defined_for_slice</code> primitive + <a href="https://github.com/brandon-behring/eval-toolkit/issues/40">#40</a> <code>LeakageCheck.name</code> read-only <code>@property</code> + <a href="https://github.com/brandon-behring/eval-toolkit/issues/41">#41</a> <code>parallel_map</code> worker-copy memory documentation. All 3 closed upstream on 2026-05-18 at 20:13 UTC. Bonus primitives also available: <code>fit_temperature_binary</code> (v0.35.0), <code>n_jobs</code> on <code>evaluate()</code> / <code>evaluate_folded()</code> (v0.36.0), <code>TokenizationLeakageCheck</code> (v0.37.0).</p></li>
 <li><p><strong><code>src/eval/slice_analysis.py</code></strong> — refactored to use upstream <code>eval_toolkit.is_metric_defined_for_slice</code> per #39 resolution. Local <code>SINGLE_CLASS_INCOMPATIBLE_METRICS</code> constant <strong>deleted</strong> (uses upstream <code>eval_toolkit.SINGLE_CLASS_INCOMPATIBLE_METRICS</code>). Local <code>is_metric_defined_for_slice(slice_name, metric_name)</code> function preserved as a thin wrapper that derives <code>is_single_class=slice_name in SINGLE_CLASS_SLICES</code> and delegates to upstream. Project-specific knowledge of which slice names are single-class stays local (<code>SINGLE_CLASS_SLICES</code> frozen-set kept). <code>__all__</code> updated. No callsite changes (the wrapper preserves the local signature).</p></li>
@@ -3328,8 +3314,8 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 </ul>
 </section>
-<section id="changed-29" class="level3">
-<h3 class="anchored" data-anchor-id="changed-29">Changed</h3>
+<section id="changed-30" class="level3">
+<h3 class="anchored" data-anchor-id="changed-30">Changed</h3>
 <ul>
 <li><p><strong><code>_quarto.yml</code></strong> — <code>RESULTS.md</code> added to <code>project.render</code> allowlist; sidebar “Reading guide” section gains RESULTS as the third entry (after EXECUTIVE_SUMMARY + index.qmd); navbar gains a “Results” link between “Reading guide” and “Methodology (TOC)” for top-level discoverability.</p></li>
 <li><p><strong>Cross-reference pointers added</strong> — <code>index.qmd</code> Results section + <code>EXECUTIVE_SUMMARY.md</code> reading-path step 4 + <code>WRITEUP.md §Results</code> source-data paragraph all gain pointers to <code>RESULTS.md</code> as the canonical artifact-disclosure page. index.qmd specifically: replaces the “see WRITEUP §Results + WRITEUP/eval-design.md” pointer (under the 3-row trio table) with a RESULTS-first pointer.</p></li>
@@ -3374,8 +3360,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong><code>index.qmd</code> “Headline ADRs to read”</strong> sub-list in the A2 Audit path — curated 11-ADR list (ADR-005, 015, 016, 017, 018, 022, 046, 050, 051, 052, 053) so audit-path readers don’t face the full 53-ADR ledger.</p></li>
 </ul>
 </section>
-<section id="changed-30" class="level3">
-<h3 class="anchored" data-anchor-id="changed-30">Changed</h3>
+<section id="changed-31" class="level3">
+<h3 class="anchored" data-anchor-id="changed-31">Changed</h3>
 <ul>
 <li><p><strong><code>index.qmd</code></strong> — full rewrite per the ADR-053 conventions. Status section anchored in v1.0.4 reality (“Phase 5 closed at v1.0.0; reading-guide architecture anchored at v1.0.4”; 53 ADRs); previously read as Phase-0-time scaffolding (“At Phase 0-07 close, the spokes are skeletons; Phase 5 populates them”). EXECUTIVE_SUMMARY promoted as A1 Quick-skim step 1. HF Hub model-card URLs added as a 4th submission anchor.</p></li>
 <li><p><strong>Repo-wide stale-content sweep</strong> — 23 stale items across 9 files corrected:</p>
@@ -3458,8 +3444,8 @@ ul.task-list li input[type="checkbox"] {
 <li>3 upstream eval-toolkit issues filed with real URLs and ledger rows updated: <a href="https://github.com/brandon-behring/eval-toolkit/issues/39">#39</a> <code>is_metric_defined_for_slice</code> primitive, <a href="https://github.com/brandon-behring/eval-toolkit/issues/40">#40</a> <code>LeakageCheck</code> Protocol <code>name</code> read-only relaxation, <a href="https://github.com/brandon-behring/eval-toolkit/issues/41">#41</a> <code>parallel_map</code> worker-copy memory documentation + shared-state pattern.</li>
 </ul>
 </section>
-<section id="changed-31" class="level3">
-<h3 class="anchored" data-anchor-id="changed-31">Changed</h3>
+<section id="changed-32" class="level3">
+<h3 class="anchored" data-anchor-id="changed-32">Changed</h3>
 <ul>
 <li><strong><code>README.md</code> — thesis-first opening + library-first ecosystem block.</strong> Eval-fairness thesis (first-person; user’s draft voice) promoted ABOVE the 3 status callouts. The 3 companion OSS repos (eval-toolkit / runpod-deploy / research_toolkit) get substantive one-line descriptors replacing the previous parenthetical placeholders. SDD + immutable Michael-Nygard ADR convention named in the opening paragraph. §Headline characterisation lead re-anchored to the cross-family OOD framing (training pool is 4 direct-injection sources; OOD slate probes 4 attack families absent from training).</li>
 <li><strong><code>WRITEUP.md</code> §1 Motivation</strong> — first-person thesis blockquote added above the existing motivation prose. §1.5 Attack-type taxonomy gains a “Note on what ‘OOD’ means here” callout under the train/test composition table — explicitly contrasts “in-domain test is still direct-injection, just an unseen source” with “the 5-slice OOD slate probes different attack FAMILIES”. §Results headline lead rewritten with “The negative result IS the result” framing tied to the cross-family contrast.</li>
@@ -3487,8 +3473,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong><code>decisions/ADR-051-v1.0.x-carryforward-of-t0-and-invariant-scaffolds.md</code></strong> — narrow supersession of ADR-034 (T0 score-match wiring axis only; T1 + T3 tiers unchanged) and ADR-039 (gate 3 invariant-scaffold unskip axis only; gates 1+2+4+5+6 unchanged). Explicit v1.1.x landing conditions for both blocks. Per the audit’s explicit invitation: <em>“Either finish this path or write a superseding ADR that explicitly waives it for submission”</em>; this ADR is the supersession path closure.</li>
 </ul>
 </section>
-<section id="changed-32" class="level3">
-<h3 class="anchored" data-anchor-id="changed-32">Changed</h3>
+<section id="changed-33" class="level3">
+<h3 class="anchored" data-anchor-id="changed-33">Changed</h3>
 <ul>
 <li><strong><code>decisions/ADR-034-reproducibility-tier-full-ladder.md</code></strong> — frontmatter gains <code>superseded_by: [ADR-051]</code>.</li>
 <li><strong><code>decisions/ADR-039-acceptance-criteria-six-gate-integration-checklist.md</code></strong> — same.</li>
@@ -3520,8 +3506,8 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 </ul>
 </section>
-<section id="changed-33" class="level3">
-<h3 class="anchored" data-anchor-id="changed-33">Changed</h3>
+<section id="changed-34" class="level3">
+<h3 class="anchored" data-anchor-id="changed-34">Changed</h3>
 <ul>
 <li><strong>AUPRC standardisation across WRITEUP + spokes</strong> (was: AUROC headline; methodologically inconsistent with eval-design.md §5.1’s PR-AUC preference). WRITEUP §Results headline rung-grid + §Results lift-vs-floor table + §Results headline claims + §Takeaways now lead with AUPRC; AUROC retained as a secondary cross-paper-comparable diagnostic. WRITEUP/model-rungs.md per-rung “Result:” blurbs rewritten the same way. Pooled_ood positive-class prevalence (0.374) computed + surfaced as the random-predictor AUPRC baseline; the honest finding tightens: even frozen-probe’s <code>pooled_ood</code> AUPRC (0.364) lands ~0.01 <em>below</em> the prevalence baseline.</li>
 <li><strong><code>_quarto.yml</code> render allowlist expanded</strong> to include <code>SPEC_SHEET.md</code>, <code>SUBMISSION_AUDIT.md</code>, <code>NEXT_STEPS.md</code>, <code>assumptions.md</code>, <code>decisions/upstream_issues.md</code>. These were previously auto-copied as raw <code>.md</code> into <code>_site/</code>; reviewer click resulted in raw markdown download. Now rendered as HTML; new “Reference” sidebar section between Evidence + Decisions surfaces them in the nav.</li>
@@ -3556,8 +3542,8 @@ ul.task-list li input[type="checkbox"] {
 <li><code>gh-pages</code> orphan branch on origin (one-time bootstrap so <code>quarto-actions/publish@v2</code> works).</li>
 </ul>
 </section>
-<section id="changed-34" class="level3">
-<h3 class="anchored" data-anchor-id="changed-34">Changed</h3>
+<section id="changed-35" class="level3">
+<h3 class="anchored" data-anchor-id="changed-35">Changed</h3>
 <ul>
 <li><code>WRITEUP.md</code> becomes a TOC/landing page; §1 Motivation + §2 Approach + §Results (extracted §7 headline) + §Lessons brief + §12 Appendix. All 4 leftover <code>[OPEN: ...]</code> tokens resolved with declarative ADR-linked content.</li>
 <li><code>SPEC_SHEET.md</code> rung-language aligned to ADR-050 narrowing — reference slate compresses from 4-rung (2 LLM judges + ProtectAI v1
@@ -3711,11 +3697,30 @@ ul.task-list li input[type="checkbox"] {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -3729,8 +3734,70 @@ ul.task-list li input[type="checkbox"] {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -3744,6 +3811,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -3906,44 +3974,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -4041,6 +4119,9 @@ ul.task-list li input[type="checkbox"] {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 
