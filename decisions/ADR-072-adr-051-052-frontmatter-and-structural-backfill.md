@@ -172,7 +172,7 @@ populated retroactively.
    frontmatter backfill as one ADR.** Rejected — they're different
    narrow-relaxation classes (slug-sweep vs frontmatter-backfill) with
    different supersession scopes. Cleaner to keep them as separate
-   ADRs in the 071 → 072 → 073 → 074 → 075 sequence.
+   ADRs in the 071 → 072 → 073 → 075 sequence.
 
 ## Linked ADRs
 

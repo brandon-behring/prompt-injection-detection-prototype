@@ -4,6 +4,8 @@ Project-specific terminology, alphabetized. **This is a living document — it e
 
 > **Convention**: when a new project-specific term is introduced in any spec / writeup / ADR / transcript / dossier file, add an entry here within the same commit (or as a follow-up `docs: glossary +<term>` commit). The anti-pattern *"Introducing a project-specific term without adding it to docs/GLOSSARY.md"* is in CLAUDE.md.
 
+<a id="canonical-terminology-conventions-added-at-v120-per-adr-064-c1"></a>
+
 ## Canonical terminology conventions (added at v1.2.0 per ADR-064 §C1)
 
 Some terms have a prose-form vs identifier-form split (e.g., `chunk-and-average` in prose vs `chunk_and_average` as the YAML config / code identifier). The split is deliberate; this table is the canonical reference so contributors and readers can resolve any ambiguity:
@@ -174,7 +176,7 @@ Inserted after each phase in `docs/ROADMAP.md`: before exiting the phase, audit 
 
 ## SDD (Spec-Driven Development)
 
-Methodology where a binding spec drives implementation. Decisions locked before code; ADRs document changes. Tests are invariants. See `SPEC_STRATEGY.md` for the chosen pack-size + alternatives rejected.
+Methodology where a binding spec drives implementation. The first decisions are locked before code; ADRs record them, the later ones and every change. Tests are invariants. See `SPEC_STRATEGY.md` for the chosen pack-size + alternatives rejected.
 
 ## SPEC_GREENFIELD.md
 

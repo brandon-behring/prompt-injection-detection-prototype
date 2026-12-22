@@ -1101,9 +1101,7 @@ def test_index_qmd_reading_paths_present() -> None:
     section header (reproduce-numbers path with T0 plus T1 plus T3 references per
     ADR-034); (5) index.qmd contains a Repo map section enumerating src plus
     scripts plus configs plus decisions plus results plus tests plus WRITEUP plus
-    WRITEUP/; (6) index.qmd contains a Submission anchors section listing the
-    three reviewer URLs (source pin at submission tag plus live Quarto site plus GH
-    release page) per ADR-033 reviewer-email URL plan; (7) WRITEUP/reproducibility.md
+    WRITEUP/; (6) WRITEUP/reproducibility.md
     spoke exists (slotted by ADR-031 for ADR-034 content). Adding a new spoke or
     reading-path section is allowed without superseding ADR; spoke removal requires
     superseding ADR.

@@ -20,6 +20,25 @@ Each release entry links closed audit findings (`SUBMISSION_AUDIT.md`) and closi
 
 ## [Unreleased]
 
+### Changed
+
+- The pages no longer say that every decision record was locked before the code.
+  By git date, the first 40 were committed before any file under `src/`; the
+  others came with the code or after it.
+- 27 links to folders, which the published site answered with 404, now point at
+  the decisions index or at the folder on GitHub. `make site-audit` fails on
+  such a link.
+- The pre-commit type check uses the versions of `uv.lock` and checks the whole
+  project, as the lint job does.
+
+### Removed
+
+- One governance record, the cover-letter template, the "Submission anchors"
+  sections, and the descriptions of the rented machines. Five older release
+  entries were shortened to match. The run manifests under `artifacts/runpod/`
+  still list the names of the machine descriptions. No method or result changed;
+  see `decisions/README.md`.
+
 ## [1.3.14] — 2026-05-27 {#v1-3-14}
 
 **CI remediation for v1.3.13 publish + lint failures.** Two CI workflows
@@ -1875,7 +1894,7 @@ change.
   "anti-correlated with cross-family attack class" (P1-5; propagates
   the v1.2.11 reframe already at for-hiring-managers.md:34).
 - CLAUDE.md ADR count 70 → 76; expand governance parenthetical with
-  ADR-073/074/075/076; append ADR-073 pointer after narrow-exceptions
+  ADR-073/075/076; append ADR-073 pointer after narrow-exceptions
   block; note frontmatter-completeness backfill is a fifth class
   governed by ADR-072/076 precedent (P1-2 + P1-3).
 - AGENTS.md — backport §Narrow exceptions from CLAUDE.md so
@@ -2025,10 +2044,6 @@ no methodology, model, data, compute, or result change.
   table on the same page showed 6 (full-FT row at 0.558). Bullet
   now mentions full-FT with the "LODO direct-source only" caveat +
   ADR-075 citation.
-- **ADR-064 redaction marker tightened**: "[Verbatim user feedback
-  redacted 2026-05-20 per ADR-074 narrow-relaxation; verbatim user
-  wording preserved in private transcript file.]" became "[Verbatim
-  wording redacted per ADR-074.]". Reduces curiosity invitation.
 - **§9.5 Anti-correlation finding: honest empirical-scope caveat
   added**. The "lexical overfitting + label-relevance shift"
   mechanism in WRITEUP/limitations §9.5 is *interpretation* from
@@ -2041,8 +2056,8 @@ no methodology, model, data, compute, or result change.
 
 ### Decisions
 
-- No new ADRs. ADR-064 redaction marker tightening + AUROC table-row
-  phrasing variety land under ADR-073 Class A/B narrow-relaxation
+- No new ADRs. AUROC table-row phrasing variety lands under ADR-073
+  Class A/B narrow-relaxation
   discipline (no decision content changes; surface polish only).
 
 ## [1.2.10] — 2026-05-20 {#v1-2-10}
@@ -2157,11 +2172,6 @@ original submission reviewer pin per ADR-033.
   Same authorization surface; reduced "immutability is loose" reader
   optic from 4 signals to 1 rule + 4 exceptions. ADRs 067-070 remain as
   historical artifacts; prospective citation moves to ADR-073.
-- **ADR-074**: redact verbatim self-criticism quote in ADR-064. Replaces
-  the publicly-readable "doesn't demonstrate clear thought" wording with
-  a neutral paraphrase preserving the decision context. Original verbatim
-  feedback preserved in the (private; gitignored) transcript file per
-  AGENTS.md transcript discipline.
 - **ADR-075**: full-FT OOD drop rationale unified narrative. Consolidates
   ADR-050 Revision 2 (FUSE-crash-forced-drop framing) + ADR-052
   (methodology-load-bearing-with-crash-as-trigger framing) into a single
@@ -2470,11 +2480,6 @@ page. Third (and final) stage of the v1.1.3 → v1.1.4 → v1.2.0 clarity-and-
 consistency series. Per [ADR-064](decisions/ADR-064-writeup-hiring-manager-clarity-and-consistency-pass.md)
 (layered additively on top of ADR-062 — no supersession).
 
-Triggered by 2026-05-19 user feedback that the v1.1.1 navigation pass left the
-writeup *"jargon heavy and dense and pretty unreadable to a hiring manager —
-doesn't demonstrate clear thought."* Then expanded: *"take a broad look over
-everything ... to make sure we are consistent throughout the guide."*
-
 ### Added
 
 - **`decisions/ADR-064-writeup-hiring-manager-clarity-and-consistency-pass.md`**
@@ -2650,10 +2655,7 @@ landing page).
 **Patch release**: ADR-062 Quarto writeup clarity rewrite — the first
 of a three-stage clarity-and-consistency series (v1.1.3 baseline →
 v1.1.4 consistency-only fix-pack → v1.2.0 heavy clarity pass +
-hiring-manager landing). Triggered by 2026-05-19 user feedback that
-the v1.1.1 navigation pass left the writeup *"jargon heavy and dense
-and pretty unreadable to a hiring manager. Doesn't demonstrate clear
-thought."*
+hiring-manager landing).
 
 This release is a bundled commit of the parallel doc-rewrite work
 authored per [ADR-062](decisions/ADR-062-quarto-writeup-clarity-and-canonical-figures.md).

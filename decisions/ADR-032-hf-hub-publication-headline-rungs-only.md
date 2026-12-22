@@ -126,7 +126,7 @@ Plus markdown body covering: intended use ("research and methodology characteris
 ### Neutral
 
 - **Final published-rung list** is provisional until Phase 5 — the discipline (publish headline rungs with model card) is locked; the exact list depends on which rungs the writeup leads with after Phase 3-4 analysis.
-- **HF Hub org choice**: published under `BBehring` username (per MCP auth context — already authenticated). Optional alternative — create a `ciphero-take-home` org for org-namespaced repos. Not chosen now; would require account-level admin to create the org.
+- **HF Hub org choice**: published under `BBehring` username (per MCP auth context — already authenticated). Optional alternative — create a separate org for org-namespaced repos. Not chosen now; would require account-level admin to create the org.
 
 ### Limitation
 
@@ -137,7 +137,7 @@ The publication set is small (3-4 rungs) by design. A reviewer who wants to audi
 - **Headline-rung composition shift**: if Phase 3-4 analysis reveals a non-headline ablation rung carries methodology-interpretation weight (e.g., demonstrates a specific failure mode that's central to the writeup narrative), promote that rung into the publication set via Phase 5 ADR amendment without superseding this ADR. The discipline (publish headline rungs with model card) is locked; the exact list is provisional and revisable.
 - **Disclosure-surface concern escalation**: if a Phase 1+ surprise reveals that published checkpoints expose a specific class of adversarial attack the writeup didn't anticipate, switch to option A (no publication; private retention with reviewer-on-request escalation) via superseding ADR. The reproducibility tier (per ADR-034) would then collapse to T1 + T3 only.
 - **Production-deployment scope extension**: if the writeup expands to include a deployment-grade classifier claim, publication discipline tightens to include responsible-disclosure embargo period + safety review per a superseding ADR.
-- **HF Hub org creation**: if maintaining 3-4 model repos under personal username proves awkward (e.g., conflates with personal hobby projects), migrate to a `ciphero-take-home` org via superseding ADR with URL-migration notes.
+- **HF Hub org creation**: if maintaining 3-4 model repos under personal username proves awkward (e.g., conflates with personal hobby projects), migrate to a separate org via superseding ADR with URL-migration notes.
 
 ## Alternatives Considered
 

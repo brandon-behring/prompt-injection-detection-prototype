@@ -17,6 +17,8 @@ Both guides cover the same content. Pick the register that fits.
 
 ## Persona-specific paths
 
+<a id="technical-reviewer-path"></a>
+
 ### Path A — Academic reviewer (~20–25 min)
 
 Read [WRITEUP_PAPER.md](./WRITEUP_PAPER.md) end-to-end. It is structured
@@ -26,7 +28,7 @@ references to ADRs at every methodology decision. Bibliography includes
 external papers, project artifacts, and ADR citations.
 
 If you want depth on a specific subsection, the methodology spokes are
-at [WRITEUP/](./WRITEUP/) — 8 files covering data decisions, evaluation
+at [WRITEUP/](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/WRITEUP) — 8 files covering data decisions, evaluation
 design, model details, threshold policy, reference-scorer audit,
 methodology guarantees, reproducibility, and limitations + future work.
 
@@ -79,20 +81,12 @@ prose. 5 canonical figures + raw artifact pointers.
 
 - **Glossary**: [docs/GLOSSARY.md](./docs/GLOSSARY.md) — all technical
   terms used in either guide, with cross-references.
-- **Decisions**: 81 ADRs at [decisions/](./decisions/) lock the
+- **Decisions**: 80 ADRs at [decisions/](./decisions/README.md) record the
   methodology choices. Both guides cite specific ADRs at every
   methodology decision point.
 - **Evidence trail**: [EVIDENCE.md](./EVIDENCE.md) for external-evidence
   audit (training corpus contamination, reference scorer training
   pools, etc.).
-
-## Submission anchors
-
-- **Current state**: [`tree/v1.3.13`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/v1.3.13)
-  (2026-05-26) — live-site source.
-- **Original submission tag**: [`tree/v1.0.0`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/v1.0.0)
-  (2026-05-18) — preserved as historical reviewer pin per ADR-033.
-- **Live rendered site**: <https://brandon-behring.github.io/prompt-injection-detection-prototype/>.
 
 ## Repo map
 

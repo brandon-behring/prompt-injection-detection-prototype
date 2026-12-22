@@ -24,7 +24,7 @@ claim: >-
   `superseded_by: ["062"]` to mirror ADR-062's forward declaration;
   (b) ADR-071-075 `closing_commit:` with the verified SHAs from
   git log (ADR-071 = `37c2b32`, ADR-072 = `8105f37`,
-  ADR-073 = `ba342c7`, ADR-074 = `14f0c05`, ADR-075 = `428971c`).
+  ADR-073 = `ba342c7`, ADR-075 = `428971c`).
   No decision content changes; only audit-trail completeness is
   restored.
 source: REPO_AUDIT_2026-05-21.md §P1-6 (ADR-062 missing
@@ -42,15 +42,14 @@ supersedes:
   - "071"  # on the empty-closing_commit-frontmatter axis only; ADR-071 closure stands
   - "072"  # same axis
   - "073"  # same axis
-  - "074"  # same axis
   - "075"  # same axis
 superseded_by:
 acceptance_criterion: >-
   `grep '^superseded_by' decisions/ADR-046-*.md decisions/ADR-054-*.md
   decisions/ADR-061-*.md` shows three `["062"]` values (was empty/[]).
   `grep '^closing_commit' decisions/ADR-071-*.md decisions/ADR-072-*.md
-  decisions/ADR-073-*.md decisions/ADR-074-*.md decisions/ADR-075-*.md`
-  shows five populated SHAs (was empty). `scripts/regenerate_audit.py
+  decisions/ADR-073-*.md decisions/ADR-075-*.md`
+  shows four populated SHAs (was empty). `scripts/regenerate_audit.py
   --check` passes after the backfill with 76 CLAIM rows (ADR-076 added).
 linked_adrs:
   - "046"  # superseded_by backfilled
@@ -60,7 +59,6 @@ linked_adrs:
   - "071"  # closing_commit backfilled
   - "072"  # precedent ADR for frontmatter-backfill discipline + closing_commit backfilled
   - "073"  # immutability rule consolidated re-statement (this ADR cites its narrow-relaxation framework) + closing_commit backfilled
-  - "074"  # closing_commit backfilled
   - "075"  # closing_commit backfilled
 ---
 
@@ -96,8 +94,8 @@ superseded R2; same pattern here)."* The same pattern should apply
 to ADR-046 + ADR-054 + ADR-061 → ADR-062.
 
 **Gap B — empty `closing_commit:` on ADR-071 through ADR-075**.
-The five 2026-05-20 governance ADRs (cross-ref slug-sweep + frontmatter
-backfill + immutability re-statement + redaction governance + full-FT
+The four 2026-05-20 governance ADRs (cross-ref slug-sweep + frontmatter
+backfill + immutability re-statement + full-FT
 OOD narrative unification) all ship with empty `closing_commit:`
 frontmatter. The ADR-072 precedent (`closing_commit: v1.0.9 ...` on
 ADR-051 and `closing_commit: v1.0.3` on ADR-052) established that
@@ -142,8 +140,6 @@ which reports the commit that first added each file:
   (commit `feat(adr): ADR-072 backfill ADR-051+052 frontmatter and structural debt`)
 - `ADR-073:25` — `closing_commit:` → `closing_commit: ba342c7`
   (commit `feat(adr): ADR-073 immutability rule consolidated re-statement`)
-- `ADR-074:27` — `closing_commit:` → `closing_commit: 14f0c05`
-  (commit `feat(adr): ADR-074 redact verbatim self-criticism quote in ADR-064`)
 - `ADR-075:27` — `closing_commit:` → `closing_commit: 428971c`
   (commit `feat(adr): ADR-075 unify full-FT OOD drop rationale (ADR-050+052)`)
 
@@ -173,7 +169,7 @@ CLAIM count goes 75 → 76 (this ADR added).
 - Future ADRs in the v1.2.x trail (ADR-076 onward) start with the
   same empty-closing_commit pattern by design; the recursive backfill
   cycle is documented as a known governance pattern in this ADR
-- All 8 target ADRs' decision content is unchanged; only frontmatter
+- All 7 target ADRs' decision content is unchanged; only frontmatter
   audit-trail metadata is restored
 - v1.2.13 patch's subsequent commits (C2 reader-facing accuracy sweep
   through C7 audit-trail close) can safely claim "76 ADRs" because
@@ -244,9 +240,6 @@ CLAIM count goes 75 → 76 (this ADR added).
 - **ADR-073** (Immutability rule consolidated re-statement):
   `closing_commit` backfilled to `ba342c7`. ADR-076 invokes
   ADR-073's narrow-relaxation framework for authorization.
-- **ADR-074** (ADR-064 self-criticism quote redaction):
-  `closing_commit` backfilled to `14f0c05`. Decision content
-  unchanged.
 - **ADR-075** (Full-FT OOD drop rationale unified narrative):
   `closing_commit` backfilled to `428971c`. Decision content
   unchanged.

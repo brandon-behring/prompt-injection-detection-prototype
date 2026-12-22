@@ -4,6 +4,8 @@
 
 **A methodology-focused evaluation of prompt-injection detectors under cross-family distribution shift.** Asks one question: when detectors trained on direct prompt-injection examples meet attack families they didn't see, do they still work?
 
+<!-- Origin of the study: one sentence, by the author. -->
+
 > **Pick a guide for the full methodology** — both cover the same content:
 > [WRITEUP_PAPER.md](./WRITEUP_PAPER.md) (academic IMRAD, ~20–25 min) or
 > [WRITEUP_NARRATIVE.md](./WRITEUP_NARRATIVE.md) (narrative arc, ~15–20 min).
@@ -180,7 +182,7 @@ make render-figures   # render canonical F1-F5 figures from evals/
 
 ## How this project thinks
 
-- **Spec-driven development** — 81 immutable Architecture Decision Records under [`decisions/`](./decisions/) lock methodology choices before code lands.
+- **Spec-driven development** — 80 ADRs (Architecture Decision Records) under [`decisions/`](./decisions/README.md) record the methodology choices; the first 40 were accepted before any code under `src/`.
 - **Library-first invariant** — shared evaluation primitives live in upstream libraries ([eval-toolkit](https://github.com/brandon-behring/eval-toolkit), [runpod-deploy](https://github.com/brandon-behring/runpod-deploy), [research_toolkit](https://github.com/brandon-behring/research_toolkit)); local code is project-specific glue. Upstream gaps land in [`decisions/upstream_issues.md`](./decisions/upstream_issues.md) before any local workaround.
 - **Confound-control discipline** — when the headline result raised the natural follow-up ("does a longer context window fix the OOD gap?"), a controlled DeBERTa-v3-base ablation was designed (chunk-and-average vs head-truncation). Result: a publishable null. See [ADR-060](./decisions/ADR-060-deberta-v3-base-long-context-ablation-methodology.md).
 
@@ -193,15 +195,15 @@ make render-figures   # render canonical F1-F5 figures from evals/
 | [`WRITEUP_NARRATIVE.md`](./WRITEUP_NARRATIVE.md) | narrative story-arc article (~15–20 min) |
 | [`RESULTS.md`](./RESULTS.md) | exact tables, 5 canonical figures, raw artifact pointers |
 | [`WRITEUP.md`](./WRITEUP.md) | 1-page router pointing at the two guides |
-| [`WRITEUP/`](./WRITEUP/) | 8 detailed methodology spokes (deep-dive references) |
+| [`WRITEUP/`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/WRITEUP) | 8 detailed methodology spokes (deep-dive references) |
 | [`EVIDENCE.md`](./EVIDENCE.md) | external-evidence audit trail |
 | [`NEXT_STEPS.md`](./NEXT_STEPS.md) | future-work surface |
-| [`decisions/`](./decisions/) | 81 ADRs documenting methodology + governance |
-| [`evals/`](./evals/) | metrics, bootstrap CIs, operating points, per-row predictions |
-| [`docs/plots/`](./docs/plots/) | F1-F5 figures + metadata sidecars (provenance trail) |
+| [`decisions/`](./decisions/README.md) | 80 ADRs documenting methodology + governance |
+| [`evals/`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/evals) | metrics, bootstrap CIs, operating points, per-row predictions |
+| [`docs/plots/`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/docs/plots) | F1-F5 figures + metadata sidecars (provenance trail) |
 | [`docs/GLOSSARY.md`](./docs/GLOSSARY.md) | term definitions referenced by both guides |
-| [`notebooks/`](./notebooks/) | static-rendered Jupytext appendices |
-| [`src/`](./src/), [`scripts/`](./scripts/), [`tests/`](./tests/) | implementation + verification |
+| [`notebooks/`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/notebooks) | static-rendered Jupytext appendices |
+| [`src/`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/src), [`scripts/`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/scripts), [`tests/`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/main/tests) | implementation + verification |
 
 ## Key terms (quick reference)
 
@@ -216,12 +218,5 @@ More definitions in [`docs/GLOSSARY.md`](./docs/GLOSSARY.md).
 ## What it does not claim
 
 Single-turn English text classification only. Not in scope: multilingual attacks, encoded payloads (base64/leetspeak/Unicode confusables), paraphrase robustness, adversarial perturbations, full multi-turn system behavior, deployment threshold recommendations. The [reference-scorer audit](./WRITEUP/reference-scorer-audit.md) §5.6 names the threat-model deferrals explicitly.
-
-## Submission anchors
-
-- **Current state:** [`tree/v1.3.13`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/v1.3.13) (2026-05-26) — live-site source
-- **Original submission tag:** [`tree/v1.0.0`](https://github.com/brandon-behring/prompt-injection-detection-prototype/tree/v1.0.0) (2026-05-18) — preserved as historical reviewer pin per ADR-033
-- **Live rendered site:** <https://brandon-behring.github.io/prompt-injection-detection-prototype/>
-- **HF Hub checkpoints:** [frozen probe](https://huggingface.co/BBehring/prompt-injection-frozen-probe), [LoRA](https://huggingface.co/BBehring/prompt-injection-lora)
 
 </details>

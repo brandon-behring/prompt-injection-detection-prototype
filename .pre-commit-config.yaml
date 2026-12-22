@@ -17,28 +17,34 @@ repos:
       - id: mypy
         additional_dependencies:
           [
-            pytest,
-            types-PyYAML,
-            huggingface_hub>=0.25,
-            pandas-stubs>=2.2,
-            numpy>=2.0,
-            openai>=1.50,
-            "transformers>=4.48",
-            "peft>=0.13",
-            "torch>=2.5",
-            "accelerate>=1.0",
-            "pydantic>=2.5",
-            "anthropic>=0.40",
+            # The versions of uv.lock, so that this hook and `uv run mypy --strict .`
+            # (the lint job) judge the same code against the same types. With open
+            # ranges the hook took each new release of anthropic, transformers and
+            # pandas-stubs, and turned red on unchanged code (2026-08-21).
+            # When uv.lock moves, move these with it.
+            "pytest==9.0.3",
+            "types-PyYAML==6.0.12.20260510",
+            "huggingface_hub==1.15.0",
+            "pandas-stubs==3.0.0.260204",
+            "numpy==2.4.4",
+            "openai==2.37.0",
+            "transformers==5.8.1",
+            "peft==0.19.1",
+            "torch==2.11.0",
+            "accelerate==1.13.0",
+            "pydantic==2.13.4",
+            "anthropic==0.102.0",
             # v1.3.1 PR-2: scripts/audit_numbers.py reads parquets via pyarrow + computes
             # via scikit-learn. Required for mypy --strict to resolve imports.
-            "pyarrow>=17",
-            "scikit-learn>=1.5",
+            "pyarrow==24.0.0",
+            "scikit-learn==1.8.0",
           ]
-        args: [--strict]
-        # v1.2.8: notebooks/ are folder-paired Jupytext exploratory code with
-        # untyped pandas/numpy operations; pyproject.toml [tool.mypy]
-        # exclude already lists them but pre-commit invokes mypy with
-        # explicit file paths so a hook-level exclude is also needed.
+        # The whole project, as in the lint job. With only the changed files, a commit
+        # that changes a test but not the script it imports fails on the import.
+        args: [--strict, .]
+        pass_filenames: false
+        # A change under notebooks/ alone does not start the check;
+        # pyproject.toml [tool.mypy] leaves them out of it.
         exclude: ^notebooks/
   - repo: https://github.com/kynan/nbstripout
     rev: 0.7.1

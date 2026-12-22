@@ -24,7 +24,9 @@ SCRIPTS_DIR = Path(__file__).resolve().parents[2] / "scripts"
 sys.path.insert(0, str(SCRIPTS_DIR))
 
 from audit_rendered_site import (  # noqa: E402
+    audit,
     _plain_text_from_html,
+    dead_folder_links,
     expected_html_paths,
     is_external_or_fragment,
 )
@@ -126,3 +128,40 @@ def test_expected_html_paths_includes_notebooks(tmp_path: Path) -> None:
     names = {p.name for p in notebook_paths}
     assert "01_canonical_results.html" in names
     assert "04_ood_slate.html" in names
+
+
+# ---- dead_folder_links ----
+
+
+@pytest.mark.unit
+def test_dead_folder_links_flags_folder_without_index(tmp_path: Path) -> None:
+    """A link to a folder that GitHub lists but the site does not serve is reported."""
+    (tmp_path / "docs").mkdir()
+    (tmp_path / "decisions").mkdir()
+    (tmp_path / "docs" / "page.html").write_text(
+        '<a href="../decisions/">x</a> <a href="../gone/#part">y</a>', encoding="utf-8"
+    )
+    assert dead_folder_links(tmp_path) == [
+        "docs/page.html -> ../decisions/",
+        "docs/page.html -> ../gone/#part",
+    ]
+
+
+@pytest.mark.unit
+def test_dead_folder_links_accepts_served_and_external_folders(tmp_path: Path) -> None:
+    """A folder with an index page, a file link and an external folder are not reported."""
+    (tmp_path / "guide").mkdir()
+    (tmp_path / "guide" / "index.html").write_text("", encoding="utf-8")
+    (tmp_path / "page.html").write_text(
+        '<a href="./guide/">a</a> <a href="./guide/index.html">b</a> '
+        '<a href="https://github.com/o/r/tree/main/evals/">c</a>',
+        encoding="utf-8",
+    )
+    assert dead_folder_links(tmp_path) == []
+
+
+@pytest.mark.unit
+def test_audit_reports_dead_folder_links(tmp_path: Path) -> None:
+    """`audit` runs the folder check, so `make site-audit` fails on such a link."""
+    (tmp_path / "page.html").write_text('<a href="./gone/">x</a>', encoding="utf-8")
+    assert any("page.html -> ./gone/" in failure for failure in audit(tmp_path))
