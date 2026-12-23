@@ -135,3 +135,6 @@
 
 # v1.3.5 ADR-053 references retired EXECUTIVE_SUMMARY.md (per ADR-078) — 404 expected on github.com/main; ADR body immutable per CLAUDE.md.
 ^https://github\.com/brandon-behring/prompt-injection-detection-prototype/blob/main/EXECUTIVE_SUMMARY\.md$
+
+# lkml.org answers scripts with a robot check (502, or a challenge page); decisions/upstream_issues.md cites one message there.
+^https://lkml\.org/lkml/2025/12/23/264$
