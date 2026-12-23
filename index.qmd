@@ -17,8 +17,6 @@ random floor on cross-family OOD — their rankings are anti-correlated with
 truth on attack classes they were not trained on. Only the frozen
 ModernBERT probe stays above the floor.
 
-<!-- Origin of the study: one sentence, by the author. -->
-
 This page is the 60-second landing. Pick how you want to read the rest:
 
 ---

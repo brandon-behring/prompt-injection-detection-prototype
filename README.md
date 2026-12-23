@@ -4,8 +4,6 @@
 
 **A methodology-focused evaluation of prompt-injection detectors under cross-family distribution shift.** Asks one question: when detectors trained on direct prompt-injection examples meet attack families they didn't see, do they still work?
 
-<!-- Origin of the study: one sentence, by the author. -->
-
 > **Pick a guide for the full methodology** — both cover the same content:
 > [WRITEUP_PAPER.md](./WRITEUP_PAPER.md) (academic IMRAD, ~20–25 min) or
 > [WRITEUP_NARRATIVE.md](./WRITEUP_NARRATIVE.md) (narrative arc, ~15–20 min).
